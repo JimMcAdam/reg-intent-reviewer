@@ -170,3 +170,7 @@ JSON schema: `python -m reg_intent_reviewer schema`.
 - An LLM API key (OpenAI-compatible or Anthropic) to try live mode.
 - A GitHub account/repo if he wants to publish. Nothing has been pushed anywhere.
 - His read of the storage analysis, ideally checked by someone who knows transmission licensing, before it is shown to i.AI as more than a prototype.
+
+## Licence
+
+The code is released under the [MIT Licence](LICENSE). Cached source documents in `data/sources/` stay under their publishers' own terms (UK legislation and many public-sector documents are under the Open Government Licence v3.0).
