@@ -66,8 +66,9 @@ VERDICT: MATERIAL MISMATCH (confidence: medium). The prohibition fits its purpos
 Needs Python 3.10+ (developed on 3.13) and `pdftotext` only if you refresh sources.
 
 ```bash
-cd /workspace/projects/reg-intent-reviewer
-python3 -m venv .venv && .venv/bin/pip install -r requirements.txt   # already done on this box
+git clone https://github.com/JimMcAdam/reg-intent-reviewer.git
+cd reg-intent-reviewer
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m reg_intent_reviewer list
 .venv/bin/python -m reg_intent_reviewer review storage-b6                 # terminal report
 .venv/bin/python -m reg_intent_reviewer review storage-b6 --format md     # or html, json
@@ -176,7 +177,7 @@ JSON schema: `python -m reg_intent_reviewer schema`.
 - Live Lex test: `RUN_NETWORK=1 .venv/bin/python -m pytest` (passed on 2026-12-10).
 
 ## Tests
-`.venv/bin/python -m pytest -q` gives 105 passed, 1 skipped offline (the skipped one is the live Lex test); 106 passed with `RUN_NETWORK=1`. They cover quote verification (including fabricated and tampered cases), schema and consistency checks, all three examples through every output format and the CLI, the backends against mocked HTTP, and the Lex client.
+`.venv/bin/python -m pytest -q` gives 108 passed, 1 skipped offline (the skipped one is the live Lex test); 109 passed with `RUN_NETWORK=1`. They cover quote verification (including fabricated and tampered cases), schema and consistency checks, all three examples through every output format and the CLI, the backends against mocked HTTP, and the Lex client.
 
 ## Limitations (please read before showing this to anyone)
 - **Not legal advice; analyses are AI-drafted and unreviewed.** The draft amendment is illustrative, not parliamentary-counsel drafting.
@@ -187,11 +188,6 @@ JSON schema: `python -m reg_intent_reviewer schema`.
 - No GB cost-benefit evidence for grid boosters is included, and none was found.
 - Late-night refreshment: no evidence on actual harms, so no amendment is proposed.
 - A Wills Act example was considered and dropped: no official source for the purpose of "presence".
-
-## What still needs Jim
-- An LLM API key (OpenAI-compatible or Anthropic) to try live mode.
-- A GitHub account/repo if he wants to publish. Nothing has been pushed anywhere.
-- His read of the storage analysis, ideally checked by someone who knows transmission licensing, before it is shown to i.AI as more than a prototype.
 
 ## Licence
 
