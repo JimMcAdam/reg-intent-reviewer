@@ -56,6 +56,23 @@ def test_review_all_to_directory(tmp_path, capsys, no_keys):
     assert sorted(p.stem for p in tmp_path.glob("*.md")) == example_ids()
 
 
+def test_review_single_to_file(tmp_path, capsys, no_keys):
+    target = tmp_path / "nested" / "report.html"
+    assert main(["review", "storage-b6", "--format", "html", "--out", str(target)]) == 0
+    assert target.is_file() and target.read_text(encoding="utf8").startswith("<!DOCTYPE html>")
+
+
+def test_review_single_to_new_directory_with_trailing_slash(tmp_path, capsys, no_keys):
+    out = tmp_path / "reports"
+    assert main(["review", "storage-b6", "--format", "md", "--out", str(out) + "/"]) == 0
+    assert out.is_dir() and [p.name for p in out.iterdir()] == ["storage-b6.md"]
+
+
+def test_review_single_to_existing_directory(tmp_path, capsys, no_keys):
+    assert main(["review", "storage-b6", "--format", "json", "--out", str(tmp_path)]) == 0
+    assert (tmp_path / "storage-b6.json").is_file()
+
+
 def test_verify_passes_on_shipped_data(capsys):
     assert main(["verify"]) == 0
     out = capsys.readouterr().out

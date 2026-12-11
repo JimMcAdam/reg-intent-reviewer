@@ -43,7 +43,7 @@ def _build_parser() -> argparse.ArgumentParser:
                    help="analysis backend (default: precomputed - needs no API key)")
     r.add_argument("--model", help="model name for LLM backends (or set REG_REVIEW_MODEL)")
     r.add_argument("--format", choices=FORMATS, default="text", help="output format (default: text)")
-    r.add_argument("--out", help="write to this file (or directory with --all) instead of stdout")
+    r.add_argument("--out", help="write to this file instead of stdout; a directory (existing, ending in /, or with --all) gets <example-id>.<ext>")
     r.add_argument("--color", choices=("auto", "always", "never"), default="auto")
 
     v = sub.add_parser("verify", help="verify quotes, source hashes and analyses (offline)")
@@ -80,7 +80,12 @@ def _cmd_review(args: argparse.Namespace) -> int:
         return 2
     ids = example_ids() if args.all else [args.example]
     color = args.color == "always" or (args.color == "auto" and sys.stdout.isatty() and not args.out)
-    out_dir = Path(args.out) if (args.all and args.out) else None
+    # --out is a directory when reviewing --all, when it names an existing
+    # directory, or when it ends with a path separator ("out/"). Otherwise it is
+    # a file path. Reports in a directory are named <example-id>.<ext>.
+    out_dir = None
+    if args.out and (args.all or args.out.endswith(("/", "\\")) or Path(args.out).is_dir()):
+        out_dir = Path(args.out)
     if out_dir:
         out_dir.mkdir(parents=True, exist_ok=True)
     for eid in ids:
@@ -111,6 +116,7 @@ def _cmd_review(args: argparse.Namespace) -> int:
             target.write_text(text, encoding="utf8")
             print(f"wrote {target}")
         elif args.out:
+            Path(args.out).parent.mkdir(parents=True, exist_ok=True)
             Path(args.out).write_text(text, encoding="utf8")
             print(f"wrote {args.out}")
         else:
