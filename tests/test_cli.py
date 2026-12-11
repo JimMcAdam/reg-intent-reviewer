@@ -78,3 +78,14 @@ def test_module_entry_point_runs_as_documented():
                           cwd=ROOT, capture_output=True, text=True, timeout=60)
     assert proc.returncode == 0, proc.stderr
     assert "## 4. Proposed minimal amendment" in proc.stdout
+
+
+def test_cli_grok_backend_without_key_fails_cleanly(capsys, no_keys):
+    assert main(["review", "storage-b6", "--backend", "grok"]) == 2
+    assert "XAI_API_KEY" in capsys.readouterr().err
+
+
+def test_cli_backends_lists_grok(capsys, no_keys):
+    assert main(["backends"]) == 0
+    out = capsys.readouterr().out
+    assert "grok" in out and "XAI_API_KEY is not set" in out

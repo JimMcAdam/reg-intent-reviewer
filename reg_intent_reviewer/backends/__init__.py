@@ -6,13 +6,13 @@ import os
 from typing import Mapping
 
 from .base import AnalysisBackend, BackendError, BackendUnavailable
-from .llm import AnthropicBackend, OpenAIBackend
+from .llm import AnthropicBackend, GrokBackend, OpenAIBackend
 from .precomputed import PrecomputedBackend
 
-BACKEND_NAMES = ("precomputed", "openai", "anthropic", "auto")
+BACKEND_NAMES = ("precomputed", "openai", "anthropic", "grok", "auto")
 
 __all__ = ["AnalysisBackend", "BackendError", "BackendUnavailable", "PrecomputedBackend",
-           "OpenAIBackend", "AnthropicBackend", "make_backend", "backend_status", "BACKEND_NAMES"]
+           "OpenAIBackend", "AnthropicBackend", "GrokBackend", "make_backend", "backend_status", "BACKEND_NAMES"]
 
 
 def backend_status(env: Mapping[str, str] | None = None) -> dict[str, str]:
@@ -24,6 +24,8 @@ def backend_status(env: Mapping[str, str] | None = None) -> dict[str, str]:
                   else "not available: OPENAI_API_KEY is not set",
         "anthropic": "available (ANTHROPIC_API_KEY set)" if env.get("ANTHROPIC_API_KEY", "").strip()
                      else "not available: ANTHROPIC_API_KEY is not set",
+        "grok": "available (XAI_API_KEY set)" if env.get("XAI_API_KEY", "").strip()
+                else "not available: XAI_API_KEY is not set",
     }
 
 
@@ -31,8 +33,9 @@ def make_backend(name: str = "precomputed", model: str | None = None,
                  env: Mapping[str, str] | None = None) -> AnalysisBackend:
     """Create a backend by name.
 
-    'auto' picks the first LLM backend whose key is set (OpenAI, then Anthropic) and
-    otherwise falls back to 'precomputed'.
+    'auto' picks the first LLM backend whose key is set, in the order OpenAI, Anthropic,
+    Grok (xAI), and otherwise falls back to 'precomputed'. Grok is last so that adding it
+    does not change which backend 'auto' chose before.
     """
     env = os.environ if env is None else env
     if name == "auto":
@@ -40,6 +43,8 @@ def make_backend(name: str = "precomputed", model: str | None = None,
             name = "openai"
         elif env.get("ANTHROPIC_API_KEY", "").strip():
             name = "anthropic"
+        elif env.get("XAI_API_KEY", "").strip():
+            name = "grok"
         else:
             name = "precomputed"
     if name == "precomputed":
@@ -48,4 +53,6 @@ def make_backend(name: str = "precomputed", model: str | None = None,
         return OpenAIBackend(model=model, env=env)
     if name == "anthropic":
         return AnthropicBackend(model=model, env=env)
+    if name == "grok":
+        return GrokBackend(model=model, env=env)
     raise ValueError(f"unknown backend {name!r}; choose from {', '.join(BACKEND_NAMES)}")

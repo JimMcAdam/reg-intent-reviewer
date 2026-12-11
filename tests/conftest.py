@@ -44,7 +44,8 @@ def storage_analysis():
 @pytest.fixture
 def no_keys(monkeypatch):
     for name in ("OPENAI_API_KEY", "ANTHROPIC_API_KEY", "REG_REVIEW_MODEL", "OPENAI_MODEL",
-                 "ANTHROPIC_MODEL", "OPENAI_BASE_URL", "ANTHROPIC_BASE_URL", "OPENAI_JSON_MODE"):
+                 "ANTHROPIC_MODEL", "OPENAI_BASE_URL", "ANTHROPIC_BASE_URL", "OPENAI_JSON_MODE",
+                 "XAI_API_KEY", "XAI_MODEL", "XAI_BASE_URL", "XAI_JSON_MODE"):
         monkeypatch.delenv(name, raising=False)
 
 

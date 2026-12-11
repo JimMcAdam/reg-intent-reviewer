@@ -88,18 +88,40 @@ Same pipeline, but the analysis comes from a model. Set one of:
 |---|---|
 | `openai` (any OpenAI-compatible endpoint) | `OPENAI_API_KEY`; optional `OPENAI_BASE_URL` (default https://api.openai.com/v1), `OPENAI_MODEL`, `OPENAI_JSON_MODE=0` to turn off JSON mode |
 | `anthropic` | `ANTHROPIC_API_KEY`; optional `ANTHROPIC_BASE_URL`, `ANTHROPIC_MODEL` |
-| either | `REG_REVIEW_MODEL` overrides the model name; `--model` overrides that |
+| `grok` (xAI Grok) | `XAI_API_KEY`; optional `XAI_BASE_URL` (default https://api.x.ai/v1), `XAI_MODEL`, `XAI_JSON_MODE=0` to turn off JSON mode. If `XAI_BASE_URL` is unset, `OPENAI_BASE_URL` is used as a generic override |
+| any LLM backend | `REG_REVIEW_MODEL` overrides the model name; `--model` overrides that |
 
 ```bash
-export OPENAI_API_KEY=...            # or ANTHROPIC_API_KEY
+export OPENAI_API_KEY=...            # or ANTHROPIC_API_KEY, or XAI_API_KEY for Grok
 .venv/bin/python -m reg_intent_reviewer review storage-b6 --backend openai --model <your-model>
+
+export XAI_API_KEY=...               # Grok: key from https://console.x.ai
+.venv/bin/python -m reg_intent_reviewer review storage-b6 --backend grok            # default model grok-4.7
+.venv/bin/python -m reg_intent_reviewer review storage-b6 --backend grok --model grok-4.3 --format md
 .venv/bin/python -m reg_intent_reviewer backends     # shows what is available
 ```
 
-The default model names in the code (`gpt-4o`, `claude-sonnet-4-5`) are placeholders: pass a model you
-have access to. `--backend auto` picks OpenAI, then Anthropic, then precomputed. **No key was present
-in the environment while building, so the live LLM path has only been tested against mocked HTTP**, not
-against a real model. Expect to tune the prompt (`backends/prompt.py`) the first time.
+The OpenAI and Anthropic default model names (`gpt-4o`, `claude-sonnet-4-5`) are placeholders: pass a
+model you have access to. The Grok default, `grok-4.7`, was checked against xAI's documentation on
+11 Dec 2026 (docs.x.ai now redirects to docs.grok.com): its models page lists `grok-4.7` as the latest
+flagship and recommends it "for everything else, including code", and xAI's own chat-completions
+examples use it. Model names change, so override it with `--model`, `REG_REVIEW_MODEL` or `XAI_MODEL`.
+
+Grok details, from xAI's docs and OpenAPI spec (checked 11 Dec 2026): base URL `https://api.x.ai/v1`,
+Bearer auth with `XAI_API_KEY`, and the OpenAI-compatible `POST /v1/chat/completions`, whose
+`response_format` accepts `{"type": "json_object"}` (this is what the backend sends). xAI now calls
+Chat Completions "legacy" and recommends its Responses API; Chat Completions is still documented, but
+if xAI retires it the Grok backend would need moving to `/v1/responses`.
+
+`--backend auto` picks the first LLM backend whose key is set, in the order OpenAI, Anthropic, Grok,
+and otherwise falls back to precomputed. Grok is last so adding it did not change earlier behaviour.
+
+You can also reach Grok through the generic OpenAI backend: set `OPENAI_API_KEY` to your xAI key and
+`OPENAI_BASE_URL=https://api.x.ai/v1`, then run `--backend openai --model grok-4.7`.
+
+**No API key was present in the environment, so every LLM path, Grok included, has only been tested
+against mocked HTTP responses**, not against a real model. Expect to tune the prompt
+(`backends/prompt.py`) the first time.
 
 How the LLM is kept honest: the model is handed the rule plus a numbered list of already-verified
 evidence items (P1, P2... purpose; K comparators; C context; X counterpoints). It must cite
@@ -114,7 +136,7 @@ data/sources/  cached originals + MANIFEST.json (url, retrieved date, sha256)
 data/examples/ the rule text + a library of verified evidence items per example
       |   every quote must appear verbatim in a cached source (sources.py, examples.py verify)
       v
-backends/      precomputed | openai | anthropic  ->  analysis JSON
+backends/      precomputed | openai | anthropic | grok  ->  analysis JSON
       |   validated against schema/analysis.schema.json + consistency checks (analysis.py)
       v
 report.py -> render.py   blocks -> Markdown / terminal text / HTML / JSON
@@ -154,7 +176,7 @@ JSON schema: `python -m reg_intent_reviewer schema`.
 - Live Lex test: `RUN_NETWORK=1 .venv/bin/python -m pytest` (passed on 2026-12-10).
 
 ## Tests
-`.venv/bin/python -m pytest -q` gives 97 passed, 1 skipped offline (the skipped one is the live Lex test); 98 passed with `RUN_NETWORK=1`. They cover quote verification (including fabricated and tampered cases), schema and consistency checks, all three examples through every output format and the CLI, the backends against mocked HTTP, and the Lex client.
+`.venv/bin/python -m pytest -q` gives 105 passed, 1 skipped offline (the skipped one is the live Lex test); 106 passed with `RUN_NETWORK=1`. They cover quote verification (including fabricated and tampered cases), schema and consistency checks, all three examples through every output format and the CLI, the backends against mocked HTTP, and the Lex client.
 
 ## Limitations (please read before showing this to anyone)
 - **Not legal advice; analyses are AI-drafted and unreviewed.** The draft amendment is illustrative, not parliamentary-counsel drafting.

@@ -4,7 +4,7 @@ import json
 import pytest
 
 from reg_intent_reviewer.analysis import AnalysisInvalid
-from reg_intent_reviewer.backends import (AnthropicBackend, BackendError, BackendUnavailable, OpenAIBackend,
+from reg_intent_reviewer.backends import (BACKEND_NAMES, AnthropicBackend, BackendError, BackendUnavailable, OpenAIBackend,
                                           PrecomputedBackend, backend_status, make_backend)
 from reg_intent_reviewer.backends.llm import extract_json
 from reg_intent_reviewer.backends.prompt import build_prompts
@@ -132,3 +132,96 @@ def test_non_json_reply_and_http_errors_are_reported(storage, fake_session, fake
     session = fake_session(fake_response({"unexpected": True}))
     with pytest.raises(BackendError, match="unexpected response shape"):
         AnthropicBackend(env={"ANTHROPIC_API_KEY": "k"}, session=session).analyze(storage)
+
+
+# --- Grok (xAI) ---------------------------------------------------------------
+
+def test_grok_is_a_named_backend_needing_its_own_key(no_keys):
+    from reg_intent_reviewer.backends import GrokBackend
+    assert "grok" in BACKEND_NAMES
+    assert make_backend("grok", env={"XAI_API_KEY": "k"}).name == "grok"
+    assert "not available" in backend_status({})["grok"]
+    assert "XAI_API_KEY set" in backend_status({"XAI_API_KEY": "k"})["grok"]
+    with pytest.raises(BackendUnavailable, match="XAI_API_KEY"):
+        make_backend("grok", env={"OPENAI_API_KEY": "x", "ANTHROPIC_API_KEY": "y"})
+    with pytest.raises(BackendUnavailable):
+        GrokBackend(env={"XAI_API_KEY": "  "})
+
+
+def test_auto_selection_includes_grok_last(no_keys):
+    assert make_backend("auto", env={"XAI_API_KEY": "k"}).name == "grok"
+    assert make_backend("auto", env={"XAI_API_KEY": "k", "ANTHROPIC_API_KEY": "k"}).name == "anthropic"
+    assert make_backend("auto", env={"XAI_API_KEY": "k", "OPENAI_API_KEY": "k"}).name == "openai"
+    assert make_backend("auto", env={}).name == "precomputed"
+
+
+def test_grok_backend_with_mocked_http(storage, llm_reply, fake_session, fake_response):
+    from reg_intent_reviewer.backends import GrokBackend
+    from reg_intent_reviewer.backends.llm import DEFAULT_GROK_MODEL
+    session = fake_session(fake_response({"choices": [{"message": {"content": llm_reply}}]}))
+    analysis = GrokBackend(env={"XAI_API_KEY": "xai-test"}, session=session).analyze(storage)
+
+    call = session.calls[0]
+    assert call["url"] == "https://api.x.ai/v1/chat/completions"
+    assert call["headers"]["Authorization"] == "Bearer xai-test"
+    assert call["json"]["model"] == DEFAULT_GROK_MODEL == "grok-4.7"
+    assert call["json"]["temperature"] == 0
+    assert call["json"]["response_format"] == {"type": "json_object"}
+    assert [m["role"] for m in call["json"]["messages"]] == ["system", "user"]
+    assert storage["rule"]["text"] in call["json"]["messages"][1]["content"]
+    assert analysis["meta"]["backend"] == "grok"
+    assert analysis["meta"]["model"] == "grok-4.7"
+    assert analysis["meta"]["review_status"] == "UNREVIEWED_AI_OUTPUT"
+    assert analysis["scope"]["verdict"]["mismatch"] == "material"
+
+
+def test_grok_base_url_and_json_mode_are_configurable(storage, llm_reply, fake_session, fake_response):
+    from reg_intent_reviewer.backends import GrokBackend
+    ok = {"choices": [{"message": {"content": llm_reply}}]}
+
+    session = fake_session(fake_response(ok))
+    GrokBackend(env={"XAI_API_KEY": "k", "XAI_BASE_URL": "https://us.api.x.ai/v1/"}, session=session).analyze(storage)
+    assert session.calls[0]["url"] == "https://us.api.x.ai/v1/chat/completions"
+
+    # generic OPENAI_BASE_URL override is honoured when XAI_BASE_URL is not set ...
+    session = fake_session(fake_response(ok))
+    GrokBackend(env={"XAI_API_KEY": "k", "OPENAI_BASE_URL": "http://gateway.local/v1"}, session=session).analyze(storage)
+    assert session.calls[0]["url"] == "http://gateway.local/v1/chat/completions"
+
+    # ... but XAI_BASE_URL wins over it
+    session = fake_session(fake_response(ok))
+    GrokBackend(env={"XAI_API_KEY": "k", "XAI_BASE_URL": "https://a.test/v1",
+                     "OPENAI_BASE_URL": "https://b.test/v1"}, session=session).analyze(storage)
+    assert session.calls[0]["url"] == "https://a.test/v1/chat/completions"
+
+    session = fake_session(fake_response(ok))
+    GrokBackend(env={"XAI_API_KEY": "k", "XAI_JSON_MODE": "0"}, session=session).analyze(storage)
+    assert "response_format" not in session.calls[0]["json"]
+
+
+def test_grok_model_precedence(fake_session):
+    from reg_intent_reviewer.backends import GrokBackend
+    env = {"XAI_API_KEY": "k", "XAI_MODEL": "grok-x", "OPENAI_MODEL": "not-for-grok"}
+    assert GrokBackend(env=env, session=fake_session()).model == "grok-x"
+    assert GrokBackend(env={**env, "REG_REVIEW_MODEL": "from-env"}, session=fake_session()).model == "from-env"
+    assert GrokBackend(model="from-arg", env=env, session=fake_session()).model == "from-arg"
+    # an OpenAI model setting must not leak into the Grok backend
+    assert GrokBackend(env={"XAI_API_KEY": "k", "OPENAI_MODEL": "gpt-x"}, session=fake_session()).model == "grok-4.7"
+
+
+def test_grok_errors_are_reported_with_its_own_name(storage, storage_analysis, fake_session, fake_response):
+    from reg_intent_reviewer.backends import GrokBackend
+    session = fake_session(fake_response(None, status_code=401, text="bad key"))
+    with pytest.raises(BackendError, match="grok: HTTP 401"):
+        GrokBackend(env={"XAI_API_KEY": "k"}, session=session).analyze(storage)
+    session = fake_session(fake_response({"choices": [{"message": {"content": "sorry"}}]}))
+    with pytest.raises(BackendError, match="not valid JSON"):
+        GrokBackend(env={"XAI_API_KEY": "k"}, session=session).analyze(storage)
+    session = fake_session(fake_response({"unexpected": True}))
+    with pytest.raises(BackendError, match="grok: unexpected response shape"):
+        GrokBackend(env={"XAI_API_KEY": "k"}, session=session).analyze(storage)
+    bad = copy.deepcopy(storage_analysis)
+    bad["purpose"]["objectives"][0]["evidence"] = ["Z42"]
+    session = fake_session(fake_response({"choices": [{"message": {"content": json.dumps(bad)}}]}))
+    with pytest.raises(AnalysisInvalid, match="Z42"):
+        GrokBackend(env={"XAI_API_KEY": "k"}, session=session).analyze(storage)

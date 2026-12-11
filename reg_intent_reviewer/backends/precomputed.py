@@ -25,6 +25,6 @@ class PrecomputedBackend(AnalysisBackend):
         if not path.exists():
             raise BackendUnavailable(
                 f"No precomputed analysis for {example['id']!r} (expected {path}). "
-                "Use an LLM backend (--backend openai|anthropic) or add the file.")
+                "Use an LLM backend (--backend openai|anthropic|grok) or add the file.")
         analysis = json.loads(path.read_text(encoding="utf8"))
         return validate_analysis(analysis, example)
