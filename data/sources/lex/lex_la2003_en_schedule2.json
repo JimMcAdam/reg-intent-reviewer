@@ -1,0 +1,302 @@
+{
+ "lex_request": {
+  "endpoint": "/explanatory_note/section/search",
+  "body": {
+   "query": "late night refreshment hot food hot drink Schedule 2 exempt supplies",
+   "legislation_id": "ukpga/2003/17",
+   "limit": 4
+  },
+  "base_url": "https://lex.lab.i.ai.gov.uk"
+ },
+ "retrieved": "2026-12-10",
+ "response": [
+  {
+   "created_at": "2026-12-05T11:32:00.729030Z",
+   "text": "303.For the purposes of the Act, late night refreshment means the supply of hot food or hot drink to the public, for consumption on or off the premises, between 11pm and 5am. It also means the supply of hot food or hot drink between those hours on premises to which the public has access. The Schedule contains a definition of “hot” for the purposes of the Act.\n304.Certain supplies are not covered by the definition of late night refreshment, including:\nThere are specific exemptions for the provision of hot food or drink by vending machines (where the money is inserted by members of the public rather than the staff at the premises), food or drink supplied free of charge, or by a registered charity.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_195",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "Schedule 2 – Provision of late night refreshment"
+   ],
+   "section_type": "schedule",
+   "section_number": 2,
+   "order": 194
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728890Z",
+   "text": "261.This section sets out various definitions for the purposes of this Part. The section explains in what circumstances premises will be treated as “open” and states that certain activities will not count for the purposes of determining whether premises are “open”. These are –\n\tin a case where the premises do not have a premises licence, but have a temporary event notice, any activities (other than licensable activities) taking place outside the event period in the notice\n\tany use for qualifying club activities under a club premises certificate\n\tany supplies of hot food and drink which are not licensable activities by reason of their being supplied to members of a club or the guests of members",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_164",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 171 – Interpretation of Part 8"
+   ],
+   "section_type": "section",
+   "section_number": 171,
+   "order": 163
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728229Z",
+   "text": "20.The Act has nine parts, as follows: -\n\tPart 1 – licensable activities\n\tPart 2 – licensing authorities\n\tPart 3 – premises licences\n\tPart 4 – clubs\n\tPart 5 – permitted temporary activities\n\tPart 6 – personal licences\n\tPart 7 – offences\n\tPart 8 – closure of premises\n\tPart 9 – miscellaneous and supplementary\n21.The Act repeals and replaces the existing licensing provisions in respect of alcohol sales and supplies, public entertainment and late night refreshment, regulated principally by the following statutes:\n\tLondon Government Act 1963, Schedule 12\n\tLicensing Act 1964\n\tGreater London Council (General Powers) Act 1966, Part IV\n\tPrivate Places of Entertainment (Licensing) Act 1967\n\tTheatres Act 1968\n\tLate Night Refreshment Houses Act 1969\n\tLocal Government (Miscellaneous Provisions) Act 1982, Schedule 1\n\tLicensing (Occasional Permissions) Act 1983\n\tCinemas Act 1985 and\n\tLondon Local Authorities Act 1990\n22.The theatres with letters patent from the Crown, which were exempted from the requirement for a licence under the Theatres Act 1968, are brought within the licensing regime. The privileges and exemptions enjoyed by the University of Cambridge and the Vintners of the City of London in relation to the licensing of alcohol sales are not preserved by the Act.\n23.The Act repeals the statutory provisions which provide that premises in Wales licensed for the sale of alcohol may open on Sundays only where there has been a vote in favour of such opening in the local government area where the premises are situated (see sections 66 and 67 of the Licensing Act 1964).",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_3",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": null,
+   "route": [
+    "The Act"
+   ],
+   "section_type": null,
+   "section_number": null,
+   "order": 2
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728346Z",
+   "text": "56.This section lists the categories of persons who may apply for a premises licence in respect of any premises. The principal category is anyone who carries on or proposes to carry on a business involving licensable activities on the premises. This will cover any individual (aged at least 18) or business which wishes to carry on, on a commercial basis, the sale of alcohol, the supply of alcohol by a club, or the provision of regulated entertainment (see Schedule 1) or of late night refreshment (see Schedule 2).\n57.The section also provides that the following may apply for a premises licence: a person exercising a statutory function (for example, a local authority); a person exercising any function by virtue of the Royal prerogative (for example, a body exercising functions by virtue of a royal charter); recognised clubs (see note on Part 4); charities; educational institutions; health bodies in the public and private sector; the police; and any other category of person prescribed in regulations made by the Secretary of State.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_22",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 16 – Applicant for premises licence"
+   ],
+   "section_type": "section",
+   "section_number": 16,
+   "order": 21
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.729047Z",
+   "text": "313.Part 1 of this Schedule sets out the transitional provisions for premises licences. A person who is either the holder of an existing licence or who has the consent of the holder of an existing licence may, within 6 months of a day appointed for the purposes of this Part of the Schedule, apply to the relevant licensing authority (determined in accordance with section 12 in Part 3 of the Act) for the conversion of an existing licence, or existing licences, to a premises licence. The Part lists, in paragraph 1(1), the existing licences in the current licensing regimes which may be converted to a premises licence and defines existing licensable activities to mean licensable activities authorised under an existing licence and any other licensable activities which may be carried on at the premises to which the existing licence relates which may be carried on by virtue of the existence of the licence.\n314.Paragraph 2(4) and (5) details the matters to be specified in an application for the conversion of an existing licence and the documents to accompany the application. Paragraph 3 requires an applicant for the conversion of an existing licence to give a copy of his application (with its accompanying documents) to the chief officer of police for the police area in which the premises are situated within 48 hours of the application. In circumstances where an appeal is pending against a decision to revoke or reject an application for the renewal of an existing licence and the chief officer of police is satisfied that the conversion of the existing licence would undermine the crime prevention objective or where he is satisfied that there has been a material change in circumstances since the grant of the existing licence or its last renewal such that the conversion of the existing licence would undermine the crime prevention objective, he must give a notice to that effect to both the applicant and the licensing authority. Paragraph 3(5) provides that the chief officer of police may not give such a notice after the end of the period of 28 days beginning with the day on which he received a copy of the application.\n315.By virtue of paragraph 4, a licensing authority must grant the application for conversion of an existing licence unless a notice has been given by the chief officer of police under paragraph 3 which has not been withdrawn. If a notice has been given, the authority must hold a hearing to consider that notice (unless the applicant, the chief officer of police and the licensing authority agree that this is unnecessary) and reject the application (or that part of the application which relates to the existing licence to which the notice relates) if the authority considers that it is necessary to do so for the promotion of the crime prevention objective. If the licensing authority fails to determine the application within 2 months of the receipt of the application, the application will be treated as granted. However, an application will not be granted in circumstances where the existing licence has ceased to be held by the applicant before the application is granted. Paragraph 6 provides that where a new premises licence is granted the mandatory conditions for such licences will apply.\n316.Paragraph 7 provides that a person who makes an application for the conversion of an existing licence may at the same time apply for a variation of the new premises licence (the converted licence), notwithstanding the fact that at that time it would not have been granted, as if that licence is in force under section 37 (application to vary licence to specify individual as premises supervisor) or section 34 (application to vary premises licence). If such an application is made the relevant licensing authority (see section 12) may discharge its functions in relation to that application and the relevant provisions in Part 3 of the Act will apply.\n317.This Part of the Schedule also makes provision for the consequences of an existing licence being revoked by the licensing justices or a court after the grant of the new premises licence but before the second day appointed by the Secretary of State. If this occurs in respect of all the existing licensable activities converted to the new premises licence, the new premises licence will lapse. If it occurs in respect of only some of the said existing licensable activities the licensing authority is obliged to amend the new premises licence to remove those activity or activities from it.\n318.Provision is made for the applicant to appeal against a decision by the licensing authority to reject the application for conversion of an existing licence and for the chief officer of police to appeal against a decision to grant the application after consideration of his notice of objection. Further, a right of appeal is provided for the “applicant” against a decision to amend the new licence (as mentioned in the paragraph above).\n319.These provisions enable existing licence holders, or applicants with their consent, to enjoy the same authorisation in the new system as they currently enjoy if they wish to do so.\n320.Provision is made in relation to false statements for the purposes of obtaining a new licence.\n321.Paragraph 11 applies where, rather than using the procedure set out in the earlier paragraphs, a person who currently carries on a licensable activity applies for a new premises licence under Part 3 of the Act. A licensing authority is prohibited from attaching conditions to the premises licence which would have the effect of restricting the opening hours to more limited hours than the current “permitted hours” under Part 3 of the Licensing Authority Act 1964.\n322.Part 2 of this Schedule makes similar transitional provisions to those in Part 1 in relation to applications by clubs which are registered for the purposes of Part 2 of the Licensing Act 1964 to convert their existing club certificate under that Part to a club premises certificate.\n323.Part 3 of this Schedule sets out the transitional provisions for personal licences. During the transitional period (defined as the period of not less than six months specified by order), a holder of an existing justices’ licence (granted under the Licensing Act 1964) authorising the sale of alcohol by retail will be entitled to apply for the grant to him of a personal licence without having to possess the licensing qualification ordinarily required under Part 6 of the Act, provided that certain requirements are met. These are that he produces his current justices’ licence, his photograph (in a prescribed form) and a statement (if appropriate) relating to his convictions for relevant offences or foreign offences.\n324.The applicant must give a copy of the application for a personal licence to the chief officer of police within 48 hours of making the application. The chief officer of police may give an objection notice if he is satisfied, having regard to the applicant’s conviction for any relevant offence or foreign offence, that the exceptional circumstances of the case are such that the grant of the licence would undermine the crime prevention objective. If no objection has been made by the police and the licensing authority is satisfied that the applicant holds a justices’ licence the application must be granted. If the authority is not satisfied that the applicant holds a licence it must reject the application. If the police have objected to the grant, the licensing authority must hold a hearing (unless the applicant, police and the authority agree otherwise) to consider the objection. As a result of the consideration of the objection notice the licensing authority must reject the application if it considers it necessary for the promotion of the crime prevention objective to do so or grant the application in any other case. Provisions in Part 6 of the Act relating to the notification of determinations by the licensing authority apply in relation to the authority’s decision (see section 122). Rights of appeal are conferred on the applicant and the chief officer of police.\n325.If an authority fails to determine an application for a personal licence within 3 months of its receipt, the application will be treated as granted.\n326.Part 4 of this Schedule provides that during the transitional period licensing authorities should consult representatives of existing justices’ licences and registered clubs in their area in forming their licensing policy.\n327.Section 191 (meaning of “alcohol”) excludes “denatured alcohol”. This is the term which, from the commencement of section 5(1) of the Finance Act 1995 is to be used to refer to what is currently referred to as “methylated spirits”. Pending the commencement of that provision, section 191 has effect by virtue of paragraph 30 of this Schedule as if it referred to “methylated spirits”.\n328.The Schedule also makes provision for savings in relation to some of the provisions which are repealed by the Act. To the extent that the provisions repealed are relied upon in other statutes (in particular, local enactments relating to London) their effect is preserved.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_201",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "Schedule 8 – Transitional provision etc."
+   ],
+   "section_type": "schedule",
+   "section_number": 8,
+   "order": 200
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728236Z",
+   "text": "25.This section in subsection (1) lists four activities which are to be regulated by the provisions of the Act and which constitute licensable activities. These are: -\n\tthe sale by retail of alcohol (see commentary on sections 191 and 192);\n\tthe supply of alcohol by clubs;\n\tthe provision of regulated entertainment (see commentary on Schedule 1); and\n\tthe provision of late night refreshment (see commentary on Schedule 2).\n26.In subsection (2), this section lists those licensable activities which, for the purposes of the Act, are “qualifying club activities” and which as a consequence may be carried on by qualifying clubs under a club premises certificate (see commentary on Part 4 of the Act). Qualifying club activities are: -\n\tthe supply of alcohol by clubs to members for consumption on or off the premises;\n\tthe sale by retail of alcohol by clubs to members’ guests for consumption on the premises; and\n\tthe provision of regulated entertainment by the club for its members and guests.\n27.Subsection (1)(b) specifies as a licensable activity the supply of alcohol by or on behalf of a club to or to the order of its members. This is necessary due to the fact that alcohol in possession of a club will belong to its members and in terms of its further distribution to the members there will be no sale by retail. However, a sale by retail will take place in relation to purchases by guests of members.\n28.Some bodies which call themselves “clubs” are in fact not within the ownership or control of their members. In such cases, any supplies of alcohol to members are sales by retail. Subsection (3) ensures that the references in the Act to the supply of alcohol by clubs to members do not include supplies by such clubs.\n29.Finally, in subsection (7), the section refers forward to sections 173, 174 and 175 in Part 9 of the Act which provide that certain activities which would otherwise fall within subsection (1) are not licensable activities for the purposes of the Act (see commentary on Part 9).",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_5",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 1 – Licensable activities and qualifying club activities"
+   ],
+   "section_type": "section",
+   "section_number": 1,
+   "order": 4
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728904Z",
+   "text": "267.The giving of a sealed container of alcohol as a prize in a lottery will not be counted as a licensable activity for the purposes of the Act if:\n\tthe lottery is promoted as incidental to a bazaar, sale of work, fete, dinner, dance, sporting or athletic events or other entertainment of a similar character\n\tafter the deduction of all relevant expenses, none of the proceeds are used for private gain\n\tnone of the prizes are money prizes\n\tthe tickets or chances are sold or issued and the result of the draw is announced at the time of, and in the same place as, the entertainment\n\tthe lottery or draw is not the main inducement to attend the entertainment\n268.Subsection (3) defines the expenses which are ‘relevant’ for the purposes of this section as those incurred in the course of arranging and holding the entertainment, and those in connection with the lottery or draw, including the printing of tickets and buying prizes.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_169",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 175 – Exemption for raffle, tombola etc."
+   ],
+   "section_type": "section",
+   "section_number": 175,
+   "order": 168
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728225Z",
+   "text": "3.In April 2000 the Government published a White Paper on reforming alcohol and entertainment licensing (Time for Reform: Proposals for the Modernisation of Our Licensing Laws; CM 4696). This White Paper set out proposals for modernising and integrating the alcohol, public entertainment, theatre, cinema, night café and late night refreshment house licensing schemes in England and Wales. The White Paper outlined the key aims of the proposals:\n4.The White Paper also set out proposals for reducing the burden of unnecessary regulation. Its proposals were intended to ensure that the provision of additional opportunities for licensable activities were matched by additional measures enabling the police and licensing authorities to act promptly to maintain public order and safety.\n5.Since the publication of the White Paper in 2000, responsibility for alcohol and entertainment licensing policy has been transferred from the Home Office to the Department for Culture, Media and Sport.\n6.The Act provides for a unified system of regulation of the activities of the sale and supply of alcohol, the provision of regulated entertainment (see Schedule 1), and the provision of late night refreshment (see Schedule 2). In the Act, these activities are referred to collectively as “the licensable activities”.\n7.The purpose of the system of licensing for licensable activities is to promote four fundamental objectives (“the licensing objectives”). Those objectives are –\n8.The system of licensing is achieved through the provision of authorisations through personal licences, premises licences, club premises certificates and temporary event notices.\n9.Personal licences authorise individuals to sell or supply alcohol, or authorise the sale or supply of alcohol, for consumption on or off premises for which a premises licence is in force for the carrying on of that activity (see paragraph 10). To qualify for a personal licence an individual must be aged 18 or over, possess a recognised qualification and be in a position to show the licensing authority (see paragraph 34 below) that he has not been convicted of certain offences (“relevant offences” and “foreign offences”, see paragraph 189 below). If a person has been convicted of a relevant offence or foreign offence, following notification to the chief officer of police and consideration of any objections from the police, the licensing authority must grant a personal licence unless it considers that doing so would undermine the crime prevention objective (see paragraph 7a) above). Personal licences last for ten years and are be renewable.\n10.A premises licence authorises the holder of the licence to use the premises to which the licence relates (“the licensed premises”) for licensable activities. The premises licence details operating conditions. The purpose of these conditions is to regulate the use of the premises for licensable activities in line with the licensing objectives. A premises licence has effect until the licence is revoked or surrendered, but otherwise is not time limited unless the applicant requests a licence for a limited period. Representations may be made about an application for the grant of a premises licence; for example by local residents and businesses, the police, the fire authority and public bodies with responsibility for environmental health. The representations must concern the promotion of the licensing objectives. Once the licence has been granted the same classes of persons and bodies may seek a review of the premises licence and the conditions attaching to it.\n11.Club premises certificates provide authorisation for qualifying clubs (see paragraph 119 below) to use club premises for qualifying club activities. The qualifying club activities are a subset of the licensable activities. They are the supply of alcohol by or on behalf of a club to a member of the club, the sale by retail of alcohol by or on behalf of a club to a guest of a member for consumption on the premises and the provision of regulated entertainment by or on behalf of a club for its members and guests. As with premises licences, the right to make representations on the application for a club premises certificate is given to a range of persons and bodies.\n12.In contrast to the existing law, the Act does not prescribe the days or the opening hours when alcohol may be sold by retail for consumption on or off premises. Nor does it specify when other licensable activities may be carried on. Instead, the applicant for a premises licence or a club premises certificate will be able to choose the days and the hours during which they wish to be authorised to carry on licensable activities at the premises for which a licence is sought. The licence will be granted on those terms unless, following the making of representations to the licensing authority, the authority considers it necessary to reject the application or vary those terms for the purpose of promoting the licensing objectives.\n13.Personal licences, premises licences and club premises certificates are granted by licensing authorities under the Act, which generally will be the local authority for the area in which the premises are situated or, in the case of personal licences, in which the individual applicant is normally resident.\n14.The Act provides procedures for regulating the discharge by the licensing authority of its functions. Authorities are required to publish a policy framework document every three years. In producing the document a licensing authority is required to take account of the views of those representing the holders of licences and certificates, local residents and businesses, the police, and the fire authority. Licensing authorities are also required to take into account guidance issued by the Secretary of State.\n15.In addition, the Act establishes new arrangements for the carrying on of licensable activities at occasional, temporary events. These arrangements replace systems of “occasional permissions” and “occasional licences”. They apply in relation to events with less than 500 people attending. The new arrangements are based on a notification to the licensing authority of salient details of the event and an acknowledgement by that authority of the notification. To reflect the temporary nature of the events, these arrangements do not place organisers under the same obligations as apply in relation to those who regularly wish to undertake licensable activities on or from premises.\n16.The Act provides for the setting of fees in relation to applications, notifications, licences and certificates. The fees will be set centrally and are intended to be set on the basis of full cost recovery. The Act requires each licensing authority to establish a register relating to the grant of licences and certificates and the giving of temporary event notices and associated matters. The Act includes a power for the Secretary of State to provide for the establishment of a central database to maintain matters a licensing authority is obliged to register.\n17.The Act provides licensing authorities with the power, on review of a premises licence, to suspend or revoke the licence, to exclude specific licensable activities from the licence, or to modify operating conditions attaching to the licence. These powers must be exercised with a view to promoting the licensing objectives. These same powers attach to club premises certificates.\n18.In addition, the Act confers powers on the police to close licensed premises to deal expeditiously with disorderly behaviour and excessive noise; these powers are both anticipatory and reactive.\n19.The new regime will be supported by a range of offences, inspection powers and enforcement provisions.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_2",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "overview",
+   "route": [
+    "Summary and Background"
+   ],
+   "section_type": null,
+   "section_number": null,
+   "order": 1
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728907Z",
+   "text": "269.This section provides for a general prohibition on the sale of alcohol at motorway service areas and garage forecourts. The Secretary of State may by order exclude or include any descriptions of premises from the set of those to which the prohibition applies. An example of the possible use of this power would be to lift the prohibition from garages, perhaps in rural areas, where the turnover is made up of a specified proportion of non-petrol sales. But the power is not limited to premises related to motorway service areas and garages.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_170",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 176 – Prohibition of alcohol sales at service areas, garages etc."
+   ],
+   "section_type": "section",
+   "section_number": 176,
+   "order": 169
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728643Z",
+   "text": "183.Part 6 establishes a regime for the supply of alcohol to be regulated by the granting of personal licences to individuals. The licensing of individuals separately from the licensing of premises permits the movement of personal licence holders from one set of premises to another. The Act also provides the police and licensing authorities with powers to deal with errant personal licence holders.\n184.The personal licence is to relate only to the supply of alcohol (as defined in section 111(2)) and not to other activities covered by the Act such as regulated entertainment or the provision of late night refreshment, for which no personal licence will be required. A personal licence does not authorise its holder to supply alcohol anywhere, but only from premises with a premises licence.\n185.Where premises have a premises licence authorising the supply of alcohol, a personal licence must be held by the nominated individual responsible for the day-to-day running of the licensed premises, known as the designated premises supervisor. More than one individual at the licensed premises may hold a personal licence, although it will not be necessary for all staff to be licensed. But, all supplies of alcohol under a premises licence must be made by or under the authority of a personal licence holder.\n186.A personal licence is issued for ten years in the first instance and there will be a presumption in favour of renewal if the licence holder has not been convicted of any offence.\n187.The initial grant of a personal licence will additionally be subject to the possession of an accredited qualification. However, during the transitional period, existing holders of justices’ licences for the sale of alcohol, will not be required to obtain an accredited qualification (see paragraph 23 of Schedule 8). Rather, there will be a general presumption that a personal licence will be granted automatically, except in limited circumstance (for example following representations by the police that to do so would undermine the crime prevention objective).\n188.Convictions for offences which are relevant for the purposes of the determination of applications for the grant or renewal of a personal licence include:\n\tthose involving serious crime\n\tthose involving serious dishonesty\n\tthose involving the supply of drugs\n\tcertain sexual offences\n\toffences created by the Act.\n(see paragraph 191 below on section 113 and Schedule 4).",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_109",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": null,
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 6: Personal Licences."
+   ],
+   "section_type": "part",
+   "section_number": 6,
+   "order": 108
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728840Z",
+   "text": "242.This section re-enacts provisions in the Licensing Act 1964 so that it is an offence knowingly to allow an individual under the age of 18 to sell or, in the case of a club, to supply alcohol unless each such sale or supply has been specifically approved. Subsection (4) sets out the categories of person who may commit this offence. These are\n\ta premises licence holder, designated premises supervisor or someone over 18 authorised by them, or\n\tin the case of a club, any member of officer of the club who is present on the premises in a capacity that enables him to prevent the supply, or\n\tin a case where the premises are used for a temporary permitted activity, the premises user or a person over 18 authorised by him.\nSubsection (2) provides that the offence in this section is not committed where the alcohol is sold for consumption with a table meal in a part of the premises used only for this purpose. The effect of this exception is that, for example, a minor will be able to serve alcohol in a restaurant.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_148",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 7: Offences.",
+    "Section 153 – Prohibition of unsupervised sales by children"
+   ],
+   "section_type": "section",
+   "section_number": 153,
+   "order": 147
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728853Z",
+   "text": "246.Subsections (1) and (2) provide for the prohibition of sales of alcohol at specified stations or on trains travelling between specified stations for a specified period. A prohibition order may be made by local magistrates on the application of a police officer of at least the rank of inspector, if the magistrates are satisfied that the order is necessary for the prevention of disorder. Subsection (4) requires the police officer who applied for the order (or another police officer who has been designated by the chief officer of police) to serve a copy of the order on the train operator or operators concerned. It is to be an offence knowingly to sell alcohol, or to permit its sale, in contravention of such an order.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_152",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 7: Offences.",
+    "Section 157 – Power to prohibit sale of alcohol on trains"
+   ],
+   "section_type": "section",
+   "section_number": 157,
+   "order": 151
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728850Z",
+   "text": "245.This section makes it an offence to sell alcohol by retail on or from any vehicle which is not permanently or temporarily parked. Subsection (3) provides a defence in circumstances where:\n\tthe sale was mistaken, was due to the seller relying on information given to him, was the fault of another person or was due to some cause beyond his control, and\n\the took all reasonable precautions and exercised all due diligence to avoid committing the offence.\n\tFor example, a person might mistakenly believe the beverages he is serving are non-alcoholic.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_151",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 7: Offences.",
+    "Section 156 – Prohibition of sale of alcohol on moving vehicles"
+   ],
+   "section_type": "section",
+   "section_number": 156,
+   "order": 150
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728828Z",
+   "text": "236.Subsection (1) makes it an offence for a child to buy or attempt to buy alcohol whether or not on licensed premises, or, if he is a member of a club, for him to have alcohol supplied to him by the club (in circumstances where he actively caused the supply) or attempt to do so. The offence will not be committed if the child was asked by a police constable or trading standards officer, acting in the course of their duty, to buy or attempt to buy alcohol in order to conduct test purchasing operations to establish whether licensees and staff working in licensed premises are complying with the prohibition on underage sales.\n237.Subsection (3) makes it an offence for a person to act as an agent for a child in purchasing or attempting to purchase alcohol, for example, if a child gives money to an adult to buy alcohol in an off-licence for consumption by the child. The offence also applies where a member of a club has alcohol supplied to a child or attempts to do so. Subsection (4) makes it a further offence for a person to buy or attempt to buy alcohol for consumption by a child on licensed premises, for example, where a father buys a drink for his son in a pub. The offence also applies where a member of a club has alcohol supplied to a child (in circumstances where he actively caused the supply) or attempts to do so. Subsection (5) provides that this offence will not be committed if a person aged 18 or over buys beer, wine or cider for a person aged 16 or 17 to consume with a table meal on relevant premises (see the definitions in section 159), in circumstances where the 16 or 17 year old is accompanied by an adult. This provision thus re-enacts the existing exemption in section 169D of the Licensing Act 1964.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_144",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 7: Offences.",
+    "Section 149 – Purchase of alcohol by or on behalf of children"
+   ],
+   "section_type": "section",
+   "section_number": 149,
+   "order": 143
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728831Z",
+   "text": "238.Subsection (1) makes it an offence for a child knowingly to consume alcohol on relevant premises (see the definition in section 159). The offence will thus not be committed if the child inadvertently consumes the alcohol, for example if his drink is spiked. Subsection (2) also makes it an offence knowingly to allow the consumption of alcohol by a child on relevant premises. Subsection (3) sets out the categories of person who may commit this offence. These include any person who works at the premises in a capacity that gives him the authority to prevent the consumption and, in the case of a supply by a club, to any officer or member of a club who is present at the time of the consumption in a capacity which allows him to prevent it. Subsection (4) provides that the offences in this section will not be committed where a 16 or 17-year-old consumes beer, wine or cider with a table meal (see the definition in section 159) in circumstances where he is accompanied by an adult.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_145",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 7: Offences.",
+    "Section 150 – Consumption of alcohol by children"
+   ],
+   "section_type": "section",
+   "section_number": 150,
+   "order": 144
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.729027Z",
+   "text": "298.This Schedule defines the provision of regulated entertainment as covering entertainment provided solely or partly for members of the public, or exclusively to club members and their guests, or for which a charge is made, which is provided for profit (which will include to raise money for charity). It also covers the provision of entertainment facilities for participating in entertainment.\n299.The definition would cover entertainment staged by a charity for purposes of fundraising, but would not, for example, include the provision of entertainment for a company or firm for its clients, for which no charge was made but which was connected with stimulating general goodwill which might be advantageous for the business.\n300.Forms of entertainment to be regulated by the Act include:\nwhere the entertainment takes place in the presence of an audience and is provided for their entertainment.\n301.The Secretary of State may by order (subject to the affirmative resolution procedure) amend the definitions included in the Schedule.\n302.A number of exemptions to regulated entertainment are included in the Act including:-",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_194",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "Schedule 1 – Provision of regulated entertainment"
+   ],
+   "section_type": "schedule",
+   "section_number": 1,
+   "order": 193
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728486Z",
+   "text": "114.This Part provides for arrangements for qualifying clubs (as defined in section 61), (such as the British Legion, working men’s or cricket or rugby clubs) which meet specified criteria to carry on certain licensable activities at their premises. In this Act such activities are called “qualifying club activities”. Such clubs are treated differently from other venues because they carry on activities from private premises (to which access is accordingly restricted) and because alcohol and regulated entertainment are provided otherwise than for profit.\n115.This Part establishes a system of club premises certificates, issued by the relevant licensing authority, which authorise a qualifying club to carry on qualifying club activities. Qualifying clubs have a special status under licensing law; clubs holding certificates will be exempted from the requirement for any member or employee to hold a personal licence to supply or sell alcohol to members or guests. The general offence of supplying alcohol to people under 18 applies in clubs as it does elsewhere (see commentary on Part 7 below).\n116.Applications for club premises certificates, like those for premises certificates, will be made by submitting the required documents to the licensing authority (namely, the operating schedule, a plan of the premises and a copy of the club’s rules). The operating schedule sets out the activities proposed to be undertaken, the planned hours of opening, and the arrangements the club proposes taking to promote the licensing objectives (see section 4).\n117.An application for a club premises certificate is subject to provision about advertisement and representations, similar to that for an application for a premises licence (see paragraph 60 above).",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_64",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": null,
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General"
+   ],
+   "section_type": null,
+   "section_number": null,
+   "order": 63
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728955Z",
+   "text": "287.This section defines ‘sale by retail’, of alcohol, for the purposes of the Act as a sale to a person other than a sale to a trader for trade purposes, to a club which holds a club premises certificate, to a premises licence holder or to a premises user with a temporary event notice for purposes permitted by those certificates, licences or notices. The purpose of these exemptions is to ensure that purely “business to business” sales are excluded from the scope of the Act.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_186",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 192– Meaning of ‘sale by retail’"
+   ],
+   "section_type": "section",
+   "section_number": 192,
+   "order": 185
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728822Z",
+   "text": "234.This section provides that it is an offence knowingly to allow the sale (or in, the case of clubs, the supply) of alcohol to a child, on relevant premises (see the definition in section 159). Subsections (2) and (4) set out the categories of person who may commit the offence. These include any person who works at the premises in a capacity that gives him the authority to prevent the sale (or supply), and, in the case of a supply by or on behalf of a club, an officer or member of the club who is present at the time of the supply in a capacity that gives him authority to prevent that supply.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_142",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 7: Offences.",
+    "Section 147 – Allowing sale of alcohol to children"
+   ],
+   "section_type": "section",
+   "section_number": 147,
+   "order": 141
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728537Z",
+   "text": "130.Subsections (1) to (4) provide that applications for a club premises certificate for premises which are occupied by and used for the purposes of a club may be made by a qualifying club to the relevant licensing authority (see section 68). Applications are to be made in the form prescribed in regulations made by the Secretary of State and accompanied by a fee similarly prescribed.\n131.Subsection (5) provides that the operating schedule will set out various details relating to the operation of particular club premises. Those details include the qualifying club activities to be carried out, the proposed hours of those activities and other times when it is proposed that the premises will be open to members and their guests, whether, where the qualifying club activities include the supply of alcohol, the supplies will be for consumption on or off the premises or both and a statement of how it is intended to promote the licensing objectives. The significance of the operating schedule is that if the application for the club premises certificate is granted, the details will be incorporated into the certificate, which will set out the permitted activities and the limitations on them.\n132.Subsection (6) provides that the Secretary of State must make regulations setting out how applications must be notified and advertised, and specifying when interested parties and responsible authorities can make representations to the authority.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_75",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 71 – Application for club premises certificate"
+   ],
+   "section_type": "section",
+   "section_number": 71,
+   "order": 74
+  }
+ ]
+}

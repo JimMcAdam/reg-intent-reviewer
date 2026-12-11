@@ -1,0 +1,85 @@
+{
+  "id": "psychoactive-substances",
+  "title": "Definition of a 'psychoactive substance' (Psychoactive Substances Act 2016, s.2 and Schedule 1)",
+  "domain": "Drugs / criminal law (UK-wide)",
+  "tagline": "A deliberately wide wording that matches a deliberately wide purpose - and the tool should say so.",
+  "rule": {
+    "citation": "Psychoactive Substances Act 2016 (c. 2), section 2(1)-(2), current revised text retrieved from legislation.gov.uk on 10 Dec 2026.",
+    "url": "https://www.legislation.gov.uk/ukpga/2016/2/section/2",
+    "source_id": "psa2016",
+    "text": "In this Act “psychoactive substance” means any substance which—\n(a) is capable of producing a psychoactive effect in a person who consumes it, and\n(b) is not an exempted substance (see section 3).\nFor the purposes of this Act a substance produces a psychoactive effect in a person if, by stimulating or depressing the person's central nervous system, it affects the person's mental functioning or emotional state; and references to a substance's psychoactive effects are to be read accordingly.",
+    "definitions": "The Secretary of State may by regulations amend Schedule 1 in order to—\n(a) add or vary any description of substance;\n(b) remove any description of substance added under paragraph (a).\nControlled drugs (within the meaning of the Misuse of Drugs Act 1971).\nMedicinal products.\nAlcohol or alcoholic products.\nNicotine.\nTobacco products.\nCaffeine or caffeine products.\nAny substance which—\n(a) is ordinarily consumed as food, and\n(b) does not contain a prohibited ingredient.",
+    "definitions_citation": "Section 3(2) (power to amend Schedule 1) and Schedule 1, paragraphs 1-7 (exempted substances), headings omitted.",
+    "variants": []
+  },
+  "cross_checks": [],
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "purpose",
+      "applies": "direct",
+      "source_id": "lex-psa2016-en",
+      "location": "Explanatory Notes to the Psychoactive Substances Act 2016 (Home Office), overview (via Lex)",
+      "quote": "This Act creates a blanket ban on the production, distribution, sale and supply of psychoactive substances in the United Kingdom.",
+      "note": "The stated policy is explicitly a blanket ban."
+    },
+    {
+      "id": "P2",
+      "kind": "purpose",
+      "applies": "direct",
+      "source_id": "lex-psa2016-en",
+      "location": "Explanatory Notes, policy background (via Lex)",
+      "quote": "NPS are difficult to identify and currently have to be regulated on a substance by substance, or even group by group, basis because of their diversity and the speed with which they are developed to replace drugs that are controlled under the 1971 Act.",
+      "note": "Why a listing approach was judged inadequate - the reason the definition is effect-based."
+    },
+    {
+      "id": "P3",
+      "kind": "purpose",
+      "applies": "direct",
+      "source_id": "lex-psa2016-en",
+      "location": "Explanatory Notes, policy background (via Lex)",
+      "quote": "Many NPS are only legal because they have not yet been assessed for their harms and considered for control under the 1971 Act – not because they are inherently safe to use.",
+      "note": "Harm rationale."
+    },
+    {
+      "id": "P4",
+      "kind": "purpose",
+      "applies": "direct",
+      "source_id": "lex-psa2016-en",
+      "location": "Explanatory Notes, policy background (via Lex)",
+      "quote": "The threat to public health of some new substances may be comparable to that caused by controlled illicit drugs.",
+      "note": "Public-health rationale."
+    },
+    {
+      "id": "P5",
+      "kind": "purpose",
+      "applies": "direct",
+      "source_id": "lex-psa2016-en",
+      "location": "Explanatory Notes, policy background (via Lex)",
+      "quote": "These new substances - together with other substances that have been used as intoxicants for many years (for example, nitrous oxide) - are often referred to as \"legal highs\"",
+      "note": "The notes name long-standing intoxicants such as nitrous oxide as within the target, so a wide net is intended."
+    },
+    {
+      "id": "K1",
+      "kind": "comparator",
+      "applies": "direct",
+      "source_id": "lex-psa2016-en",
+      "location": "Explanatory Notes on section 2 and Schedule 1 (via Lex)",
+      "quote": "Schedule 1 lists substances, such as food, alcohol, tobacco, caffeine, medicinal products and controlled drugs, which are excluded from the definition.",
+      "note": "Over-capture is handled by an explicit exemption list."
+    },
+    {
+      "id": "K2",
+      "kind": "comparator",
+      "applies": "direct",
+      "source_id": "lex-psa2016-en",
+      "location": "Explanatory Notes on Schedule 1, paragraph 7 (via Lex)",
+      "quote": "The definition of a prohibited ingredient is such that naturally occurring substances which have a psychoactive effect, such as nutmeg and cocoa, fall outside the definition.",
+      "note": "A worked example of the drafters deliberately carving out everyday substances."
+    }
+  ],
+  "notes_on_brief": [
+    "This is a deliberate 'no material mismatch' example: the tool should be able to say 'this wording matches its purpose' as clearly as it says 'this wording is too wide'.",
+    "Only the Act and its Explanatory Notes were consulted: no case law, enforcement data, Home Office reviews or later amendments."
+  ]
+}

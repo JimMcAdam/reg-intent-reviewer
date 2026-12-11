@@ -1,0 +1,350 @@
+{
+  "description": "Cached source documents used by the demo. 'retrieved' is the date (UTC) the cached copy was taken. 'fetch' is the URL that 'python -m reg_intent_reviewer fetch-sources' re-downloads (null = captured by hand or via the Lex API; refresh manually).",
+  "sources": [
+    {
+      "id": "si-2020-1401",
+      "title": "The Electricity and Gas (Internal Markets) (No. 2) Regulations 2020 (SI 2020/1401), as made",
+      "publisher": "legislation.gov.uk (King's Printer)",
+      "kind": "legislation",
+      "url": "https://www.legislation.gov.uk/uksi/2020/1401/made",
+      "file": "si2020-1401.xml",
+      "format": "legislation.gov.uk CLML XML (/data.xml)",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.legislation.gov.uk/uksi/2020/1401/made/data.xml"
+      },
+      "sha256": "dee2b4b3390234798f22e10fc3e992d7aead0de94023537768b26d142a391fbf"
+    },
+    {
+      "id": "si-2020-1401-em",
+      "title": "Explanatory Memorandum to SI 2020/1401 (BEIS)",
+      "publisher": "legislation.gov.uk",
+      "kind": "explanatory_memorandum",
+      "url": "https://www.legislation.gov.uk/uksi/2020/1401/pdfs/uksiem_20201401_en.pdf",
+      "file": "si2020-1401-em.pdf",
+      "text_file": "si2020-1401-em.txt",
+      "format": "PDF (text via pdftotext -layout)",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.legislation.gov.uk/uksi/2020/1401/pdfs/uksiem_20201401_en.pdf"
+      },
+      "sha256": "d87853de2653c190ac9b818976d5e530cbb9bca04974c6f583b290ef8a400562"
+    },
+    {
+      "id": "ofgem-pogg-2021",
+      "title": "Ofgem: Prohibition on Generating Guidance (POGG), draft guidance for consultation, 23 Feb 2021 (distribution licence conditions 31D and 43B)",
+      "publisher": "Ofgem",
+      "kind": "regulator_guidance",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/docs/2021/02/storage_ownership_publications_guidance_v4_0_0.pdf",
+      "file": "ofgem_storage_guidance_v4.pdf",
+      "text_file": "ofgem_storage_guidance_v4.txt",
+      "format": "PDF (text via pdftotext -layout)",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.ofgem.gov.uk/sites/default/files/docs/2021/02/storage_ownership_publications_guidance_v4_0_0.pdf"
+      },
+      "note": "This is the document the project brief named as the Ofgem guidance for B6. It is actually guidance on the DISTRIBUTION licence conditions 31D/43B (same SI, same Article 36 policy) - see README.",
+      "sha256": "e2b78e67d2d3dfcd4db9ebe2b336f14e45d687d222c124d8423df670a827556a"
+    },
+    {
+      "id": "eu-dir-2019-944-art54",
+      "title": "Directive (EU) 2019/944 (as adopted), including Article 54 (TSO ownership of storage) - legislation.gov.uk EU archive copy",
+      "publisher": "legislation.gov.uk (EU legislation archive)",
+      "kind": "legislation",
+      "url": "https://www.legislation.gov.uk/eudr/2019/944/article/54/adopted",
+      "file": "eu_directive_2019_944_adopted.xml",
+      "format": "legislation.gov.uk CLML XML",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.legislation.gov.uk/eudr/2019/944/article/54/adopted/data.xml"
+      },
+      "sha256": "77d8dbae0b52741e784d01953faf53041a90e5da101e8333f58a138b35b58fec"
+    },
+    {
+      "id": "eu-dir-2019-944-recitals",
+      "title": "Directive (EU) 2019/944, recitals (EUR-Lex text)",
+      "publisher": "EUR-Lex",
+      "kind": "legislation",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0944",
+      "file": "eu_directive_2019_944_eurlex_recitals.md",
+      "format": "Markdown from a web reader; truncated after ~100k characters (recitals only)",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "note": "EUR-Lex returns an HTTP 202 challenge to scripted downloads, so this was captured through a web reader.",
+      "sha256": "8aed8d1d69df0a084ae5dcca27303ba70aa25ce8854fe46361242886f4418a5c"
+    },
+    {
+      "id": "ofgem-keeling-2020-12",
+      "title": "Ofgem: Annex 1 - Electricity transmission licence keeling schedule (Dec 2020)",
+      "publisher": "Ofgem",
+      "kind": "regulator_publication",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/docs/2020/12/annex_1_-_keeling_schedule_electricity_transmission_0.pdf",
+      "file": "ofgem_keeling_schedule_etl_2020-12.pdf",
+      "text_file": "ofgem_keeling_schedule_etl_2020-12.txt",
+      "format": "PDF (text via pdftotext -layout)",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.ofgem.gov.uk/sites/default/files/docs/2020/12/annex_1_-_keeling_schedule_electricity_transmission_0.pdf"
+      },
+      "sha256": "50380a7e3f675af18c873303a52d19dab5e4a96b7c0531e96be3cb9f9dc8fd5a"
+    },
+    {
+      "id": "ofgem-etl-mods-2026-10",
+      "title": "Ofgem: Modifications to the Electricity Transmission Standard Licence Conditions (published 20 Oct 2026)",
+      "publisher": "Ofgem",
+      "kind": "regulator_publication",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-10/Schedule-1-modifications-to-the-electricity-transmission-standard-licence-conditions.pdf",
+      "file": "ofgem_etl_schedule1_2026-10.pdf",
+      "text_file": "ofgem_etl_schedule1_2026-10.txt",
+      "format": "PDF (text via pdftotext -layout)",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.ofgem.gov.uk/sites/default/files/2026-10/Schedule-1-modifications-to-the-electricity-transmission-standard-licence-conditions.pdf"
+      },
+      "sha256": "a2d88da5223510b8ec3e63a2e763adf0798bf4ebb26caa1a92c6ed2ef516b00a"
+    },
+    {
+      "id": "ofgem-etl-proposed-2026-07",
+      "title": "Ofgem: Proposed modifications to the Electricity Transmission Standard Licence Conditions (1 Jul 2026)",
+      "publisher": "Ofgem",
+      "kind": "regulator_publication",
+      "url": "https://www.ofgem.gov.uk/sites/default/files/2026-07/Proposed-modifications-to-the-Electricity-Transmission-Standard-Licence-Conditions.pdf",
+      "file": "ofgem_proposed_mods_etl_2026-07.pdf",
+      "text_file": "ofgem_proposed_mods_etl_2026-07.txt",
+      "format": "PDF (text via pdftotext -layout)",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.ofgem.gov.uk/sites/default/files/2026-07/Proposed-modifications-to-the-Electricity-Transmission-Standard-Licence-Conditions.pdf"
+      },
+      "sha256": "6f9c374a7a350636be8a1cca5ce904e1800ec5235df7d81fc29c4f2837c6ec6c"
+    },
+    {
+      "id": "neso-thermal-2026",
+      "title": "NESO: 2026 Thermal Constraints Update (November 2026)",
+      "publisher": "NESO",
+      "kind": "official_report",
+      "url": "https://www.neso.energy/document/390091/download",
+      "file": "neso_thermal_constraints_update_2026.pdf",
+      "text_file": "neso_thermal_constraints_update_2026.txt",
+      "format": "PDF (text via pdftotext -layout)",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.neso.energy/document/390091/download"
+      },
+      "sha256": "2c8a11ade0c9e1739f2022def558d984a468cf1ba58c232ab5c34d7beb574ce0"
+    },
+    {
+      "id": "neso-abcr-workbook-2026",
+      "title": "NESO: Public Annual Balancing Cost Report 2026 - Data Workbook",
+      "publisher": "NESO",
+      "kind": "official_data",
+      "url": "https://www.neso.energy/document/390096/download",
+      "file": "neso_annual_balancing_cost_report_2026_workbook.md",
+      "format": "Markdown rendering of the XLSX workbook, from a web reader",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "sha256": "69dc2a4cb2751c00859410e9adc7e34942a466279f56b1e2c597d95014810da7"
+    },
+    {
+      "id": "neso-balancing-act-2",
+      "title": "NESO blog: The Balancing Act Part 2: Outturn (9 Nov 2026)",
+      "publisher": "NESO",
+      "kind": "official_blog",
+      "url": "https://www.neso.energy/news/balancing-act-part-2-outturn",
+      "file": "neso_balancing_act_part2_2026-11-09.md",
+      "format": "Markdown from a web reader",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "sha256": "766b298e2a9f123478f9bf1529b28ed874224e7ed6cdae05581d6b13f1998f6e"
+    },
+    {
+      "id": "neso-balancing-act-3",
+      "title": "NESO blog: The Balancing Act (Part 3: Projections) (12 Nov 2026)",
+      "publisher": "NESO",
+      "kind": "official_blog",
+      "url": "https://www.neso.energy/news/balancing-act-part-3-projections",
+      "file": "neso_balancing_act_part3_2026-11-12.md",
+      "format": "Markdown from a web reader",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "sha256": "cd424af6a186d1baa07115ca41ca108bdb1c9a81eb10a6e1a2d05b373b35ae75"
+    },
+    {
+      "id": "tnbw-kupferzell",
+      "title": "TransnetBW: Netzbooster Kupferzell (project page, German)",
+      "publisher": "TransnetBW GmbH",
+      "kind": "operator_page",
+      "url": "https://www.transnetbw.de/de/netzentwicklung/projekte/netzbooster-kupferzell",
+      "file": "tnbw_kupferzell.md",
+      "format": "Markdown from a web reader",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "language": "de",
+      "sha256": "55b780541c191943b23ef7d6a13eef3fe33d0932a93d712e820df135c36190c0"
+    },
+    {
+      "id": "tnbw-kupferzell-tech",
+      "title": "TransnetBW: Netzbooster Kupferzell - Technologie und Umwelt (German)",
+      "publisher": "TransnetBW GmbH",
+      "kind": "operator_page",
+      "url": "https://www.transnetbw.de/de/netzentwicklung/projekte/netzbooster-kupferzell/technologie-und-umwelt",
+      "file": "tnbw_tech.md",
+      "format": "Markdown from a web reader",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "language": "de",
+      "sha256": "4bbc1fda9fc1909210d8214feeeae120da8aca572fce1ccf0156ae8a978f968a"
+    },
+    {
+      "id": "bnetza-kupferzell-2023",
+      "title": "Bundesnetzagentur: Genehmigung nach § 11b Abs. 1 Nr. 1 i.V.m. Abs. 2 EnWG fuer die Energiespeicheranlage der Netzbooster-Pilotanlage Kupferzell M646 (5 Sep 2023, German)",
+      "publisher": "Bundesnetzagentur",
+      "kind": "regulator_decision",
+      "url": "https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Energie/Unternehmen_Institutionen/EntflechtungKonzession/Entflechtung/GenehmigungKupferzell.pdf?__blob=publicationFile&v=1",
+      "file": "bnetza_kupferzell_approval.pdf",
+      "text_file": "bnetza_kupferzell_approval.txt",
+      "format": "PDF (text via pdftotext -layout)",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Energie/Unternehmen_Institutionen/EntflechtungKonzession/Entflechtung/GenehmigungKupferzell.pdf?__blob=publicationFile&v=1"
+      },
+      "language": "de",
+      "sha256": "bd091c893c4c3c48290ba9d050c4e124327623b23e89a54b39f73a65522385fc"
+    },
+    {
+      "id": "la2003-sch2",
+      "title": "Licensing Act 2003, Schedule 2 (provision of late night refreshment), current revised text",
+      "publisher": "legislation.gov.uk",
+      "kind": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/17/schedule/2",
+      "file": "la2003_sch2.xml",
+      "format": "legislation.gov.uk CLML XML",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.legislation.gov.uk/ukpga/2003/17/schedule/2/data.xml"
+      },
+      "sha256": "4be3496e833416f50014841d3c5663d4072235a7e031840740dbfdf7666a8b22",
+      "note": "Edited after download: legislation.gov.uk internal effect IDs (key-<32 hex>) in metadata replaced with key-REDACTED, because GitHub secret scanning mistakes them for Mailgun API keys. Legislative text unchanged."
+    },
+    {
+      "id": "la2003-s4",
+      "title": "Licensing Act 2003, section 4 (general duties of licensing authorities; the licensing objectives), current revised text",
+      "publisher": "legislation.gov.uk",
+      "kind": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/17/section/4",
+      "file": "la2003_s4.xml",
+      "format": "legislation.gov.uk CLML XML",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.legislation.gov.uk/ukpga/2003/17/section/4/data.xml"
+      },
+      "sha256": "7e21043cbe081dc39704f7ad876dcb984e635292bbf2564160390a4cfcf5e3d8",
+      "note": "Edited after download: legislation.gov.uk internal effect IDs (key-<32 hex>) in metadata replaced with key-REDACTED, because GitHub secret scanning mistakes them for Mailgun API keys. Legislative text unchanged."
+    },
+    {
+      "id": "lex-la2003-en-purpose",
+      "title": "Explanatory Notes to the Licensing Act 2003 (purpose of the licensing system), via Lex",
+      "publisher": "i.AI Lex (data from legislation.gov.uk)",
+      "kind": "explanatory_notes",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/17/notes/contents",
+      "file": "lex/lex_la2003_en_purpose.json",
+      "format": "Lex API JSON response",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "lex": true,
+      "sha256": "10b123f9f4a218c12a5b592a2a9b5950628e142e6bbc916b558add7493c3ba48"
+    },
+    {
+      "id": "lex-la2003-en-sch2",
+      "title": "Explanatory Notes to the Licensing Act 2003 (Schedule 2), via Lex",
+      "publisher": "i.AI Lex (data from legislation.gov.uk)",
+      "kind": "explanatory_notes",
+      "url": "https://www.legislation.gov.uk/ukpga/2003/17/notes/contents",
+      "file": "lex/lex_la2003_en_schedule2.json",
+      "format": "Lex API JSON response",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "lex": true,
+      "sha256": "c44a3513163db48470ea9761c44973e2cbf4939a10dd7e232f04cc4c3957a2a7"
+    },
+    {
+      "id": "lex-da2015-en-lnr",
+      "title": "Explanatory Notes to the Deregulation Act 2015 (late night refreshment exemptions), via Lex",
+      "publisher": "i.AI Lex (data from legislation.gov.uk)",
+      "kind": "explanatory_notes",
+      "url": "https://www.legislation.gov.uk/ukpga/2015/20/notes/contents",
+      "file": "lex/lex_da2015_en_late_night_refreshment.json",
+      "format": "Lex API JSON response",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "lex": true,
+      "sha256": "22c94d85544a8820857748f3a740178f713c92f22dfeb54b93ced3ce1df91577"
+    },
+    {
+      "id": "psa2016",
+      "title": "Psychoactive Substances Act 2016, current revised text",
+      "publisher": "legislation.gov.uk",
+      "kind": "legislation",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/2",
+      "file": "psa2016.xml",
+      "format": "legislation.gov.uk CLML XML",
+      "retrieved": "2026-12-10",
+      "fetch": {
+        "method": "http",
+        "url": "https://www.legislation.gov.uk/ukpga/2016/2/data.xml"
+      },
+      "sha256": "3276ff54d392b454efa296549dea170d6238c65e714c9f7bcad8d36261fa2474",
+      "note": "Edited after download: legislation.gov.uk internal effect IDs (key-<32 hex>) in metadata replaced with key-REDACTED, because GitHub secret scanning mistakes them for Mailgun API keys. Legislative text unchanged."
+    },
+    {
+      "id": "lex-psa2016-en",
+      "title": "Explanatory Notes to the Psychoactive Substances Act 2016 (Home Office), via Lex",
+      "publisher": "i.AI Lex (data from legislation.gov.uk)",
+      "kind": "explanatory_notes",
+      "url": "https://www.legislation.gov.uk/ukpga/2016/2/notes/contents",
+      "file": "lex/lex_psa2016_explanatory_notes.json",
+      "format": "Lex API JSON response",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "lex": true,
+      "sha256": "ba04ad9b5b81c62fe8a38ba03208a04a7ea2abc8e2a6909c16143806710ce8eb"
+    },
+    {
+      "id": "lex-uksi-2020-1401-sections",
+      "title": "Lex: section-level text of SI 2020/1401",
+      "publisher": "i.AI Lex",
+      "kind": "lex_crosscheck",
+      "url": "https://lex.lab.i.ai.gov.uk/legislation/section/lookup",
+      "file": "lex/lex_uksi-2020-1401_sections.json",
+      "format": "Lex API JSON response",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "lex": true,
+      "sha256": "8b9143b5c1853f47b498ea833ee02677eec5b044f1a40db6c904cf3f90fce4f9"
+    },
+    {
+      "id": "lex-b6-semantic-search",
+      "title": "Lex: semantic search for the B6 1A wording",
+      "publisher": "i.AI Lex",
+      "kind": "lex_crosscheck",
+      "url": "https://lex.lab.i.ai.gov.uk/legislation/section/search",
+      "file": "lex/lex_b6_semantic_search.json",
+      "format": "Lex API JSON response",
+      "retrieved": "2026-12-10",
+      "fetch": null,
+      "lex": true,
+      "sha256": "9cb5cfede1af13655a5675f6c428a70d9b56c2798830b2a42e2817215d441a6d"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+ "lex_request": {
+  "endpoint": "/explanatory_note/section/search",
+  "body": {
+   "query": "purpose of the system of licensing licensing objectives",
+   "legislation_id": "ukpga/2003/17",
+   "limit": 3
+  },
+  "base_url": "https://lex.lab.i.ai.gov.uk"
+ },
+ "retrieved": "2026-12-10",
+ "response": [
+  {
+   "created_at": "2026-12-05T11:32:00.728225Z",
+   "text": "3.In April 2000 the Government published a White Paper on reforming alcohol and entertainment licensing (Time for Reform: Proposals for the Modernisation of Our Licensing Laws; CM 4696). This White Paper set out proposals for modernising and integrating the alcohol, public entertainment, theatre, cinema, night café and late night refreshment house licensing schemes in England and Wales. The White Paper outlined the key aims of the proposals:\n4.The White Paper also set out proposals for reducing the burden of unnecessary regulation. Its proposals were intended to ensure that the provision of additional opportunities for licensable activities were matched by additional measures enabling the police and licensing authorities to act promptly to maintain public order and safety.\n5.Since the publication of the White Paper in 2000, responsibility for alcohol and entertainment licensing policy has been transferred from the Home Office to the Department for Culture, Media and Sport.\n6.The Act provides for a unified system of regulation of the activities of the sale and supply of alcohol, the provision of regulated entertainment (see Schedule 1), and the provision of late night refreshment (see Schedule 2). In the Act, these activities are referred to collectively as “the licensable activities”.\n7.The purpose of the system of licensing for licensable activities is to promote four fundamental objectives (“the licensing objectives”). Those objectives are –\n8.The system of licensing is achieved through the provision of authorisations through personal licences, premises licences, club premises certificates and temporary event notices.\n9.Personal licences authorise individuals to sell or supply alcohol, or authorise the sale or supply of alcohol, for consumption on or off premises for which a premises licence is in force for the carrying on of that activity (see paragraph 10). To qualify for a personal licence an individual must be aged 18 or over, possess a recognised qualification and be in a position to show the licensing authority (see paragraph 34 below) that he has not been convicted of certain offences (“relevant offences” and “foreign offences”, see paragraph 189 below). If a person has been convicted of a relevant offence or foreign offence, following notification to the chief officer of police and consideration of any objections from the police, the licensing authority must grant a personal licence unless it considers that doing so would undermine the crime prevention objective (see paragraph 7a) above). Personal licences last for ten years and are be renewable.\n10.A premises licence authorises the holder of the licence to use the premises to which the licence relates (“the licensed premises”) for licensable activities. The premises licence details operating conditions. The purpose of these conditions is to regulate the use of the premises for licensable activities in line with the licensing objectives. A premises licence has effect until the licence is revoked or surrendered, but otherwise is not time limited unless the applicant requests a licence for a limited period. Representations may be made about an application for the grant of a premises licence; for example by local residents and businesses, the police, the fire authority and public bodies with responsibility for environmental health. The representations must concern the promotion of the licensing objectives. Once the licence has been granted the same classes of persons and bodies may seek a review of the premises licence and the conditions attaching to it.\n11.Club premises certificates provide authorisation for qualifying clubs (see paragraph 119 below) to use club premises for qualifying club activities. The qualifying club activities are a subset of the licensable activities. They are the supply of alcohol by or on behalf of a club to a member of the club, the sale by retail of alcohol by or on behalf of a club to a guest of a member for consumption on the premises and the provision of regulated entertainment by or on behalf of a club for its members and guests. As with premises licences, the right to make representations on the application for a club premises certificate is given to a range of persons and bodies.\n12.In contrast to the existing law, the Act does not prescribe the days or the opening hours when alcohol may be sold by retail for consumption on or off premises. Nor does it specify when other licensable activities may be carried on. Instead, the applicant for a premises licence or a club premises certificate will be able to choose the days and the hours during which they wish to be authorised to carry on licensable activities at the premises for which a licence is sought. The licence will be granted on those terms unless, following the making of representations to the licensing authority, the authority considers it necessary to reject the application or vary those terms for the purpose of promoting the licensing objectives.\n13.Personal licences, premises licences and club premises certificates are granted by licensing authorities under the Act, which generally will be the local authority for the area in which the premises are situated or, in the case of personal licences, in which the individual applicant is normally resident.\n14.The Act provides procedures for regulating the discharge by the licensing authority of its functions. Authorities are required to publish a policy framework document every three years. In producing the document a licensing authority is required to take account of the views of those representing the holders of licences and certificates, local residents and businesses, the police, and the fire authority. Licensing authorities are also required to take into account guidance issued by the Secretary of State.\n15.In addition, the Act establishes new arrangements for the carrying on of licensable activities at occasional, temporary events. These arrangements replace systems of “occasional permissions” and “occasional licences”. They apply in relation to events with less than 500 people attending. The new arrangements are based on a notification to the licensing authority of salient details of the event and an acknowledgement by that authority of the notification. To reflect the temporary nature of the events, these arrangements do not place organisers under the same obligations as apply in relation to those who regularly wish to undertake licensable activities on or from premises.\n16.The Act provides for the setting of fees in relation to applications, notifications, licences and certificates. The fees will be set centrally and are intended to be set on the basis of full cost recovery. The Act requires each licensing authority to establish a register relating to the grant of licences and certificates and the giving of temporary event notices and associated matters. The Act includes a power for the Secretary of State to provide for the establishment of a central database to maintain matters a licensing authority is obliged to register.\n17.The Act provides licensing authorities with the power, on review of a premises licence, to suspend or revoke the licence, to exclude specific licensable activities from the licence, or to modify operating conditions attaching to the licence. These powers must be exercised with a view to promoting the licensing objectives. These same powers attach to club premises certificates.\n18.In addition, the Act confers powers on the police to close licensed premises to deal expeditiously with disorderly behaviour and excessive noise; these powers are both anticipatory and reactive.\n19.The new regime will be supported by a range of offences, inspection powers and enforcement provisions.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_2",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "overview",
+   "route": [
+    "Summary and Background"
+   ],
+   "section_type": null,
+   "section_number": null,
+   "order": 1
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728250Z",
+   "text": "35.This section sets out the licensing objectives that must be promoted by the licensing authority in carrying out its duties. These are: -\n\tthe prevention of crime and disorder;\n\tpublic safety;\n\tthe prevention of public nuisance;\n\tthe protection of children from harm.\n36.The four licensing objectives aim to ensure that the carrying on of licensable activities on or from premises is done in the public interest. The third licensing objective, the prevention of public nuisance, will not extend to every activity which annoys another person but will cover behaviour which, when balanced against the public interest, is found to be unacceptable. The fourth licensing objective relates to harm to children beyond matters relating to physical safety.\n37.Subsection (3) provides that when discharging its functions, the licensing authority must have regard to its policy framework document under section 5 and to any guidance issued by the Secretary of State (section 182).",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_9",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 4 - General duties of licensing authorities"
+   ],
+   "section_type": "section",
+   "section_number": 4,
+   "order": 8
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728327Z",
+   "text": "48.This Part of the Act provides for a single licensing system for all premises used for licensable activities (see note on Part 1 for description of licensable activities). The ‘relevant licensing authority’ (see section 12) is to consider applications for premises licences.\n49.Under the system established by the Act, an applicant for a premises licence will submit an operating schedule setting out certain details about the activities to be carried out on or from the premises. Where no relevant representations are made by responsible authorities (the police, fire authority, health and safety agency, etc) or interested parties (local residents and businesses), the licensing authority must grant the licence application, subject to certain mandatory conditions (see sections 19, 20 and 21).\n50.If relevant representations are received, the licensing authority must, unless specified persons agree, convene a hearing and consider the representations. This consideration may result in the rejection of the licence application in whole or in part, or the attachment of conditions to the licence that relate to the promotion of one or more of the licensing objectives.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_16",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": null,
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General"
+   ],
+   "section_type": null,
+   "section_number": null,
+   "order": 15
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728243Z",
+   "text": "32.Part 2 lists the bodies which are to be licensing authorities under the Act, describes the licensing objectives which the licensing authority must promote, and places an obligation on licensing authorities to publish a statement of licensing policy.\n33.It also sets out the requirement for a licensing authority to establish a licensing committee and covers the delegation of licensing functions to licensing committees, sub-committees or officers of the licensing authority. The sections also cover the obligation to maintain a licensing register.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_7",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": null,
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General"
+   ],
+   "section_type": null,
+   "section_number": null,
+   "order": 6
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728695Z",
+   "text": "197.This section prescribes the manner in which a licensing authority must determine an application for a personal licence. The criteria for the grant of a licence are that:\n\tthe applicant is at least 18 years old\n\the possesses an accredited licensing qualification or is of a prescribed description (see paragraph 200)\n\the has not had a personal licence forfeited in the previous five years\n\the has not been convicted of any relevant offences (see Schedule 4) or foreign offences (see paragraph 191)\n198.Subsections (3) to (6) provide that the licensing authority must reject the application for a personal licence if the applicant fails to meet one of the first three eligibility criteria. If these are met but the applicant has been convicted of a relevant offence or a foreign offence, the licensing authority may grant the personal licence only after consulting the police. The chief officer of police must have regard to the conviction for any relevant offence, or for any foreign offence which he considers comparable to a relevant offence. Within 14 days of being notified, the chief officer must give to the licensing authority notice of objection to the grant of a licence if he is satisfied that granting the licence would undermine the prevention of crime and disorder (referred to here as “the crime prevention objective”). In the absence of such an objection, the licensing authority must grant the application.\n199.When an objection is lodged by the police, the licensing authority must hold a hearing to decide whether to reject or grant the licence, and must give reasons for its decision. The need for a hearing may be dispensed with by agreement of the authority, the applicant and the police.\n200.For the purpose of this section, the ‘licensing qualification’ must be recognised by the Secretary of State (by administrative action) or must be an equivalent qualification obtained in Scotland, Northern Ireland or an EEA state other than the UK.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_116",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 6: Personal Licences.",
+    "Section 120 – Determination of application for grant"
+   ],
+   "section_type": "section",
+   "section_number": 120,
+   "order": 115
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.729047Z",
+   "text": "313.Part 1 of this Schedule sets out the transitional provisions for premises licences. A person who is either the holder of an existing licence or who has the consent of the holder of an existing licence may, within 6 months of a day appointed for the purposes of this Part of the Schedule, apply to the relevant licensing authority (determined in accordance with section 12 in Part 3 of the Act) for the conversion of an existing licence, or existing licences, to a premises licence. The Part lists, in paragraph 1(1), the existing licences in the current licensing regimes which may be converted to a premises licence and defines existing licensable activities to mean licensable activities authorised under an existing licence and any other licensable activities which may be carried on at the premises to which the existing licence relates which may be carried on by virtue of the existence of the licence.\n314.Paragraph 2(4) and (5) details the matters to be specified in an application for the conversion of an existing licence and the documents to accompany the application. Paragraph 3 requires an applicant for the conversion of an existing licence to give a copy of his application (with its accompanying documents) to the chief officer of police for the police area in which the premises are situated within 48 hours of the application. In circumstances where an appeal is pending against a decision to revoke or reject an application for the renewal of an existing licence and the chief officer of police is satisfied that the conversion of the existing licence would undermine the crime prevention objective or where he is satisfied that there has been a material change in circumstances since the grant of the existing licence or its last renewal such that the conversion of the existing licence would undermine the crime prevention objective, he must give a notice to that effect to both the applicant and the licensing authority. Paragraph 3(5) provides that the chief officer of police may not give such a notice after the end of the period of 28 days beginning with the day on which he received a copy of the application.\n315.By virtue of paragraph 4, a licensing authority must grant the application for conversion of an existing licence unless a notice has been given by the chief officer of police under paragraph 3 which has not been withdrawn. If a notice has been given, the authority must hold a hearing to consider that notice (unless the applicant, the chief officer of police and the licensing authority agree that this is unnecessary) and reject the application (or that part of the application which relates to the existing licence to which the notice relates) if the authority considers that it is necessary to do so for the promotion of the crime prevention objective. If the licensing authority fails to determine the application within 2 months of the receipt of the application, the application will be treated as granted. However, an application will not be granted in circumstances where the existing licence has ceased to be held by the applicant before the application is granted. Paragraph 6 provides that where a new premises licence is granted the mandatory conditions for such licences will apply.\n316.Paragraph 7 provides that a person who makes an application for the conversion of an existing licence may at the same time apply for a variation of the new premises licence (the converted licence), notwithstanding the fact that at that time it would not have been granted, as if that licence is in force under section 37 (application to vary licence to specify individual as premises supervisor) or section 34 (application to vary premises licence). If such an application is made the relevant licensing authority (see section 12) may discharge its functions in relation to that application and the relevant provisions in Part 3 of the Act will apply.\n317.This Part of the Schedule also makes provision for the consequences of an existing licence being revoked by the licensing justices or a court after the grant of the new premises licence but before the second day appointed by the Secretary of State. If this occurs in respect of all the existing licensable activities converted to the new premises licence, the new premises licence will lapse. If it occurs in respect of only some of the said existing licensable activities the licensing authority is obliged to amend the new premises licence to remove those activity or activities from it.\n318.Provision is made for the applicant to appeal against a decision by the licensing authority to reject the application for conversion of an existing licence and for the chief officer of police to appeal against a decision to grant the application after consideration of his notice of objection. Further, a right of appeal is provided for the “applicant” against a decision to amend the new licence (as mentioned in the paragraph above).\n319.These provisions enable existing licence holders, or applicants with their consent, to enjoy the same authorisation in the new system as they currently enjoy if they wish to do so.\n320.Provision is made in relation to false statements for the purposes of obtaining a new licence.\n321.Paragraph 11 applies where, rather than using the procedure set out in the earlier paragraphs, a person who currently carries on a licensable activity applies for a new premises licence under Part 3 of the Act. A licensing authority is prohibited from attaching conditions to the premises licence which would have the effect of restricting the opening hours to more limited hours than the current “permitted hours” under Part 3 of the Licensing Authority Act 1964.\n322.Part 2 of this Schedule makes similar transitional provisions to those in Part 1 in relation to applications by clubs which are registered for the purposes of Part 2 of the Licensing Act 1964 to convert their existing club certificate under that Part to a club premises certificate.\n323.Part 3 of this Schedule sets out the transitional provisions for personal licences. During the transitional period (defined as the period of not less than six months specified by order), a holder of an existing justices’ licence (granted under the Licensing Act 1964) authorising the sale of alcohol by retail will be entitled to apply for the grant to him of a personal licence without having to possess the licensing qualification ordinarily required under Part 6 of the Act, provided that certain requirements are met. These are that he produces his current justices’ licence, his photograph (in a prescribed form) and a statement (if appropriate) relating to his convictions for relevant offences or foreign offences.\n324.The applicant must give a copy of the application for a personal licence to the chief officer of police within 48 hours of making the application. The chief officer of police may give an objection notice if he is satisfied, having regard to the applicant’s conviction for any relevant offence or foreign offence, that the exceptional circumstances of the case are such that the grant of the licence would undermine the crime prevention objective. If no objection has been made by the police and the licensing authority is satisfied that the applicant holds a justices’ licence the application must be granted. If the authority is not satisfied that the applicant holds a licence it must reject the application. If the police have objected to the grant, the licensing authority must hold a hearing (unless the applicant, police and the authority agree otherwise) to consider the objection. As a result of the consideration of the objection notice the licensing authority must reject the application if it considers it necessary for the promotion of the crime prevention objective to do so or grant the application in any other case. Provisions in Part 6 of the Act relating to the notification of determinations by the licensing authority apply in relation to the authority’s decision (see section 122). Rights of appeal are conferred on the applicant and the chief officer of police.\n325.If an authority fails to determine an application for a personal licence within 3 months of its receipt, the application will be treated as granted.\n326.Part 4 of this Schedule provides that during the transitional period licensing authorities should consult representatives of existing justices’ licences and registered clubs in their area in forming their licensing policy.\n327.Section 191 (meaning of “alcohol”) excludes “denatured alcohol”. This is the term which, from the commencement of section 5(1) of the Finance Act 1995 is to be used to refer to what is currently referred to as “methylated spirits”. Pending the commencement of that provision, section 191 has effect by virtue of paragraph 30 of this Schedule as if it referred to “methylated spirits”.\n328.The Schedule also makes provision for savings in relation to some of the provisions which are repealed by the Act. To the extent that the provisions repealed are relied upon in other statutes (in particular, local enactments relating to London) their effect is preserved.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_201",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "Schedule 8 – Transitional provision etc."
+   ],
+   "section_type": "schedule",
+   "section_number": 8,
+   "order": 200
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728253Z",
+   "text": "38.This section requires each licensing authority to determine and publish a statement of its licensing policy every three years. The first three-year period will begin with a day appointed by the Secretary of State. Subsection (3) lists those whom the licensing authority must consult in preparing its licensing policy; these include the police, the local fire authority, people who represent holders of premises and personal licences and club premises certificates, and people representative of local businesses and residents. Schedule 8 makes transitional provision requiring holders of those representing licensees under the existing licensing regimes to be consulted until the new regime is in force. Subsection (4) imposes a duty on an authority to keep its licensing policy under review. Any revisions to it, following consultation with those listed in subsection (3), must be published. Subsection (7) provides that the Secretary of State may make regulations relating to the formation of licensing policy and the publication of licensing statements.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_10",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 5 - Statement of licensing policy"
+   ],
+   "section_type": "section",
+   "section_number": 5,
+   "order": 9
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728486Z",
+   "text": "114.This Part provides for arrangements for qualifying clubs (as defined in section 61), (such as the British Legion, working men’s or cricket or rugby clubs) which meet specified criteria to carry on certain licensable activities at their premises. In this Act such activities are called “qualifying club activities”. Such clubs are treated differently from other venues because they carry on activities from private premises (to which access is accordingly restricted) and because alcohol and regulated entertainment are provided otherwise than for profit.\n115.This Part establishes a system of club premises certificates, issued by the relevant licensing authority, which authorise a qualifying club to carry on qualifying club activities. Qualifying clubs have a special status under licensing law; clubs holding certificates will be exempted from the requirement for any member or employee to hold a personal licence to supply or sell alcohol to members or guests. The general offence of supplying alcohol to people under 18 applies in clubs as it does elsewhere (see commentary on Part 7 below).\n116.Applications for club premises certificates, like those for premises certificates, will be made by submitting the required documents to the licensing authority (namely, the operating schedule, a plan of the premises and a copy of the club’s rules). The operating schedule sets out the activities proposed to be undertaken, the planned hours of opening, and the arrangements the club proposes taking to promote the licensing objectives (see section 4).\n117.An application for a club premises certificate is subject to provision about advertisement and representations, similar to that for an application for a premises licence (see paragraph 60 above).",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_64",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": null,
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General"
+   ],
+   "section_type": null,
+   "section_number": null,
+   "order": 63
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728445Z",
+   "text": "104.By virtue of this section, the authority must hold a hearing to consider and determine any application for review and any relevant representations made in respect of it. In order for representations to be ‘relevant’ they must have been made by the holder of the premises licence, an interested party or a responsible authority (see the definitions in section 13) and they must relate to the licensing objectives. If the representations are made by an interested party there is a further requirement that the licensing authority does not consider them to be frivolous or vexatious. If it does, the authority is to explain its decision to the person who made the representations. The section provides that as a result of this review the authority must, if it considers it necessary for the promotion of the licensing objectives, either modify the conditions of the licence, exclude a licensable activity which the premises licence covers, remove the designated supervisor, suspend the licence for a period not exceeding 3 months or revoke the licence. If the licensing authority does not consider any of the steps to be necessary for the promotion of the licensing objectives, it will leave the licence untouched.\n105.Subsection (10) requires the licensing authority to notify the outcome of a review and its reasons for so deciding to the licence holder, the applicant, the police and any person who has made relevant representations. Subsection (11) provides that the determination of an application for review will not take effect until any appeal has been disposed of, or if there is no appeal at the end of the period within which an appeal may be brought (see Schedule 5).",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_56",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 52 – Determination of application for review"
+   ],
+   "section_type": "section",
+   "section_number": 52,
+   "order": 55
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728926Z",
+   "text": "277.The Act provides that licensing authorities must have regard to guidance issued by the Secretary of State in formulating their framework policy documents and in discharging their other functions under the Act. This section provides for the issue and revision of this guidance and its publication and requires the Secretary of State in the case of the initial guidance to issue it only after it has been approved in draft form by resolution of each House of Parliament. Revisions of the guidance come into force when laid before Parliament. However, they can be prayed against within 40 days and if disapproved a further revision would have to be laid under the same procedure. In the meantime the revised guidance retains full force and effect pending the laying of the further revision.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_176",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 182- Guidance"
+   ],
+   "section_type": "section",
+   "section_number": 182,
+   "order": 175
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728352Z",
+   "text": "61.Subsections (1) and (2) provide that unless relevant representations are made in respect of an application for a premises licence, a licensing authority will be required to grant a licence in accordance with the application if it is duly made. That licence will be subject to conditions consistent with those listed by the applicant in the operating schedule, and subject to the mandatory conditions set out in sections 19, 20 and 21.\n62.Subsection (3), together with subsections (6) to (8), provides that where relevant representations are made, licensing authorities are required to hold a hearing. In order for representations to be ‘relevant’ they must have been made by an interested party or a responsible authority (see the definitions in section 13, paragraph 53 above) and they must relate to the likely effect of the grant of the licence on the promotion of the licensing objectives. Representation relating to the identity of the premises supervisor may only be made by the police (see subsections (6)(c) and (9)) and must meet the requirements of subsection (9)(b). If the representations are made by an interested party there is a further requirement that the licensing authority does not consider them to be frivolous or vexatious. If it does the authority is to explain its decision to the person who made the representations.\n63.The need for a hearing can be dispensed with by agreement of the authority, the applicant for the licence and all of the parties who have made relevant representations.\n64.Subsection (4) provides that when a hearing is held (or dispensed with as indicated above), the licensing authority must, if it considers it necessary for the promotion of the licensing objectives, attach conditions to any licence granted, rule out any of the licensable activities applied for, refuse to specify a premises supervisor, or reject the application. For example, a licensing authority might decide to remove the playing of amplified recorded music after 11pm from the scope of the licence applied for by a tenant of a pub in the middle of a quiet residential area, or it might prohibit the admittance of under-18s to premises where adult entertainment is provided. If the authority takes the view that none of the foregoing steps is required to promote the licensing objectives it must grant the licence in the terms sought by the applicant.\n65.Subsection (10) provides that a licensing authority may, within the same licence, impose different conditions on different parts of the premises, or impose different conditions in relation to different licensable activities.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_24",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 18 – Determination of application for premises licence"
+   ],
+   "section_type": "section",
+   "section_number": 18,
+   "order": 23
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728643Z",
+   "text": "183.Part 6 establishes a regime for the supply of alcohol to be regulated by the granting of personal licences to individuals. The licensing of individuals separately from the licensing of premises permits the movement of personal licence holders from one set of premises to another. The Act also provides the police and licensing authorities with powers to deal with errant personal licence holders.\n184.The personal licence is to relate only to the supply of alcohol (as defined in section 111(2)) and not to other activities covered by the Act such as regulated entertainment or the provision of late night refreshment, for which no personal licence will be required. A personal licence does not authorise its holder to supply alcohol anywhere, but only from premises with a premises licence.\n185.Where premises have a premises licence authorising the supply of alcohol, a personal licence must be held by the nominated individual responsible for the day-to-day running of the licensed premises, known as the designated premises supervisor. More than one individual at the licensed premises may hold a personal licence, although it will not be necessary for all staff to be licensed. But, all supplies of alcohol under a premises licence must be made by or under the authority of a personal licence holder.\n186.A personal licence is issued for ten years in the first instance and there will be a presumption in favour of renewal if the licence holder has not been convicted of any offence.\n187.The initial grant of a personal licence will additionally be subject to the possession of an accredited qualification. However, during the transitional period, existing holders of justices’ licences for the sale of alcohol, will not be required to obtain an accredited qualification (see paragraph 23 of Schedule 8). Rather, there will be a general presumption that a personal licence will be granted automatically, except in limited circumstance (for example following representations by the police that to do so would undermine the crime prevention objective).\n188.Convictions for offences which are relevant for the purposes of the determination of applications for the grant or renewal of a personal licence include:\n\tthose involving serious crime\n\tthose involving serious dishonesty\n\tthose involving the supply of drugs\n\tcertain sexual offences\n\toffences created by the Act.\n(see paragraph 191 below on section 113 and Schedule 4).",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_109",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": null,
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 6: Personal Licences."
+   ],
+   "section_type": "part",
+   "section_number": 6,
+   "order": 108
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728716Z",
+   "text": "204.This section applies where an applicant for the grant or renewal of a personal licence is convicted of a relevant offence in the period between the application being made and its determination but knowledge of the conviction emerges only after the licence has been granted or renewed. The licensing authority may revoke a personal licence, after consultation with the police.\n205.The section requires the licensing authority to consult the police on becoming aware of such a conviction. The police will then have the opportunity to give the licensing authority notice that they object to the continuation of a licence where they believe that that would undermine the crime prevention objective. If the police object, a hearing must be held by the licensing authority (unless the licence holder, the police and the licensing authority agree that this is unnecessary). The licensing authority must give the reasons for its decision to the offender and to the police. A decision under this section does not have effect pending an appeal.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_120",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 6: Personal Licences.",
+    "Section 124 – Convictions coming to light after grant or renewal"
+   ],
+   "section_type": "section",
+   "section_number": 124,
+   "order": 119
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728442Z",
+   "text": "103.Subsections (1) to (3) make provision for an interested party or responsible authority to apply, in such manner and form as may be prescribed and subject to the regulations that must be made by the Secretary of State about requirements as to notification and advertisements, to a relevant licensing authority for a review of the premises licence. For example, a local resident may consider that the measures taken by the licensee to prevent public nuisance are insufficient and request that they be reviewed. Similarly, the police may consider that the measures put in place to prevent crime and disorder are not being effective and need to be reviewed. Subsections (4) to (7) provide that the authority can at any stage reject a ground for review in an application unless it is relevant to at least one of the licensing objectives, or (if the application is made by an interested party) if it is frivolous, vexatious or repetitious (namely, identical or substantially similar to a ground for review already considered by the authority in a previous review, or in the determination of the application for grant of the licence, and a reasonable period has not passed since that time.) Under subsection (6) if a licensing authority rejects a ground for a review on the basis that it is frivolous or vexatious it must notify the applicant of its reasons.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_55",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 51 – Application for review of premises licence"
+   ],
+   "section_type": "section",
+   "section_number": 51,
+   "order": 54
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728262Z",
+   "text": "45.Subsection (1) provides that each licensing authority must maintain a register which records details of the authorisations it issues, the temporary event notices it receives, other notices and applications to it as set out in Schedule 3, and any other information which the Secretary of State prescribes. Under subsection (2) the Secretary of State is given the power to make regulations as to how that register must be maintained. Subsections (3) to (5) provide that the information contained in the register must be made available for inspection by the public during office hours, free of charge, and that a copy of that information must be supplied on request (for a fee). Subsections (6) and (7) make provision for the Secretary of State to arrange, through administrative action, for the establishment of one or more central registers, in which case the licensing authorities may be required to pay for the cost of such arrangements.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_13",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 8 - Requirement to keep a register"
+   ],
+   "section_type": "section",
+   "section_number": 8,
+   "order": 12
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728700Z",
+   "text": "201.The licensing authority must renew a personal licence except where the applicant has been convicted of one or more relevant offences since the original grant of the licence or its last renewal. If such a conviction has occurred, the licensing authority must consult with the police and give them the opportunity to object to the renewal of the personal licence where they are satisfied that renewal would undermine the crime prevention objective. Where there is no objection the renewal must be granted. If the police object, a hearing must be held (unless the licence holder, the police and the licensing authority agree that this is unnecessary) and the authority must give the reasons for its decision.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_117",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "PART 6: Personal Licences.",
+    "Section 121 – Determination of application for renewal"
+   ],
+   "section_type": "section",
+   "section_number": 121,
+   "order": 116
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728204Z",
+   "text": "1.These explanatory notes relate to the Licensing Act 2003. They have been prepared by the Department for Culture, Media and Sport in order to assist the reader of the Act. They do not form part of the Act and have not been endorsed by Parliament.\n2.The notes need to be read in conjunction with the Act. They are not, and are not meant to be, a comprehensive description of the Act. So where a section or Schedule or part of a section or Schedule does not seem to require any explanation or comment, none is given.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_1",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "overview",
+   "route": [
+    "Introduction"
+   ],
+   "section_type": null,
+   "section_number": null,
+   "order": 0
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.729033Z",
+   "text": "305.This Schedule sets out the information to be recorded in the licensing register that all licensing authorities will be obliged to maintain (see section 8).",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_196",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "Schedule 3 – Matters to be entered in licensing register"
+   ],
+   "section_type": "schedule",
+   "section_number": 3,
+   "order": 195
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728408Z",
+   "text": "88.By virtue of this section the relevant licensing authority must grant the application to vary the designated premises supervisor except where the chief officer of police for the area gives notice that to do so would undermine the crime prevention objective, in which case a hearing must be held. The need for a hearing can be dispensed with by agreement of the authority, the applicant for the variation and the police.\n89.In any case where the police have given notice of objection under section 37 (5), the licensing authority must, if it considers it necessary for the promotion of the licensing objectives (see section 4), reject the application for this variation. In any other case the variation must be granted.\n90.The authority must notify its decision to the applicant, the police and the proposed new designated premises supervisor, and must give reasons for its decision.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_43",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 39 – Determination of section 37 application"
+   ],
+   "section_type": "section",
+   "section_number": 39,
+   "order": 42
+  },
+  {
+   "created_at": "2026-12-05T11:32:00.728259Z",
+   "text": "40.Subsections (1) and (2) of this section provide that the licensing committee will discharge all of the authority’s licensing functions, except for the function of the determination and publication of its statement of licensing policy.\n41.Subsection (3) provides that the authority may decide that its licensing committee must also discharge additional functions of the authority that are related to its licensing functions. If a licensing authority chooses to discharge such related functions itself rather than to arrange for the licensing committee to discharge them, it must consider any relevant report prepared by the licensing committee before acting in any such matter (unless it is urgent). This ensures that the licensing committee will have an input into any matter relating to the authority’s licensing functions.\n42.Subsections (5) to (8) provide that in cases where a matter concerns other functions in addition to licensing functions, a licensing authority may choose to refer the matter either to its licensing committee (having first consulted it) or to another of its committees. If the latter course is followed, then in considering the matter, that committee must consider any report unless the matter is urgent) prepared by the licensing committee. If the former course is followed the licensing committee must, in considering the matter, consider any report about the matter prepared by any of the of the authority’s other committees (again, unless the matter is urgent).\n43.Subsection (9) makes provision that if a licensing committee is unable to discharge its functions because some of its members are prevented from considering or voting on a matter – for example, if they are disqualified under the licensing authority’s standing orders because they have a financial interest in the matter – then the matter is instead referred back to the licensing authority for it to discharge its functions in relation to the matter.\n44.Subsection (10) disapplies the provisions in the section with respect to the Inner Temple and the Middle Temple with the result that in those cases the licensing authority will discharge all its licensing functions.",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2003/17_12",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2003/17",
+   "note_type": "provisions",
+   "route": [
+    "COMMENTARY ON SECTIONS",
+    "General",
+    "Section 7 - Exercise and delegation of functions"
+   ],
+   "section_type": "section",
+   "section_number": 7,
+   "order": 11
+  }
+ ]
+}

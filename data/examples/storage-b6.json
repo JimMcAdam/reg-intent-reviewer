@@ -1,0 +1,312 @@
+{
+  "id": "storage-b6",
+  "title": "Transmission owners and electricity storage (licence condition B6, para 1A)",
+  "domain": "Energy: GB electricity transmission licensing",
+  "tagline": "A blanket ban that also blocks a battery that could never distort the market it was written to protect.",
+  "rule": {
+    "citation": "Electricity transmission standard licence condition B6 (restriction on activity and financial ring fencing), paragraph 1A, inserted by regulation 3(2)(a) of the Electricity and Gas (Internal Markets) (No. 2) Regulations 2020 (SI 2020/1401), made 2 Dec 2020, in force 31 Dec 2020. Text below is the SI as made.",
+    "url": "https://www.legislation.gov.uk/uksi/2020/1401/made",
+    "source_id": "si-2020-1401",
+    "text": "The licensee must not own, develop, manage or operate an electricity storage facility, except where the licensee owns or operates an electricity storage facility which is situated on a site on which the licensee carries out its transmission business, for the purpose of continuity of supply and system resilience, and the electricity storage facility is not used to buy or sell electricity in the electricity markets.",
+    "definitions": "“electricity markets” means markets for electricity, including over-the-counter markets and electricity exchanges, markets for the trading of energy, capacity, balancing and ancillary services in all timeframes, including forward, day-ahead and intraday markets;\n“electricity storage” means the conversion of electrical energy into a form of energy that can be stored, the storing of that energy, and the subsequent reconversion of that energy back into electrical energy;\n“electricity storage facility” means a facility where electricity storage occurs; and\n“system resilience” means the ability to avoid, adapt to, and quickly and efficiently recover from potential or actual disturbance in the supply of electricity.",
+    "definitions_citation": "New paragraph 6 of condition B6, inserted by regulation 3(2)(c) of SI 2020/1401.",
+    "variants": [
+      {
+        "label": "Ofgem's December 2020 keeling schedule for licence condition B6 (the version Ofgem published for the licence)",
+        "source_id": "ofgem-keeling-2020-12",
+        "text": "The licensee must not own, develop, manage or operate an electricity storage facility, except where the licensee owns or operates an electricity storage facility which is situated on a site on which the licensee carries out its transmission business, for the purpose of continuity of supply and system resilience, or energy management and the electricity storage facility is not used to buy or sell electricity in the electricity markets.",
+        "note": "Differs from the SI as made by the words 'or energy management'. The same words appear in Ofgem's 2026 documents (below), so the licence in force appears to read this way. Why the SI text and the licence text differ is not established here; it needs checking on Ofgem's Electronic Public Register."
+      },
+      {
+        "label": "Ofgem, 'Modifications to the Electricity Transmission Standard Licence Conditions', published 20 Oct 2026 (end of the paragraph; the PDF shows 'or energy management' as unchanged baseline text)",
+        "source_id": "ofgem-etl-mods-2026-10",
+        "text": "for the purpose of continuity of supply and system resilience, or energy management and the electricity storage facility is not used to buy or sell electricity in the electricity markets.",
+        "note": "Does not change the analysis: the exception is still limited to a site where the licensee carries out its transmission business and to facilities that do not trade."
+      }
+    ]
+  },
+  "cross_checks": [
+    {
+      "source_id": "lex-uksi-2020-1401-sections",
+      "text": "The licensee must not own, develop, manage or operate an electricity storage facility, except where the licensee owns or operates an electricity storage facility which is situated on a site on which the licensee carries out its transmission business, for the purpose of continuity of supply and system resilience, and the electricity storage facility is not used to buy or sell electricity in the electricity markets.",
+      "note": "i.AI's Lex holds the same wording for SI 2020/1401 section 3 (cross-check against legislation.gov.uk)."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "purpose",
+      "applies": "direct",
+      "source_id": "si-2020-1401-em",
+      "location": "Explanatory Memorandum to SI 2020/1401, para 7.8 (end of sentence, p. 3)",
+      "quote": "Distribution Network and Transmission System Operators from owning storage facilities to ensure energy storage services are market-based and competitive.",
+      "note": "The government's own statement of why the instrument prohibits network operators from owning storage."
+    },
+    {
+      "id": "P2",
+      "kind": "purpose",
+      "applies": "direct",
+      "source_id": "si-2020-1401-em",
+      "location": "Explanatory Memorandum to SI 2020/1401, para 7.8 (start of sentence, p. 2)",
+      "quote": "The instrument amends transmission, interconnector and distribution licence conditions for energy storage placing a prohibition, subject to a limited exception, on",
+      "note": "Confirms para 7.8 covers transmission licences, and describes the exception as 'limited'."
+    },
+    {
+      "id": "P3",
+      "kind": "purpose",
+      "applies": "origin",
+      "source_id": "eu-dir-2019-944-recitals",
+      "location": "Directive (EU) 2019/944, recital 62",
+      "quote": "In the new electricity market design, energy storage services should be market-based and competitive. Consequently, cross-subsidisation between energy storage and the regulated functions of distribution or transmission should be avoided. Such restrictions on the ownership of energy storage facilities is to prevent distortion of competition, to eliminate the risk of discrimination, to ensure fair access to energy storage services to all market participants and to foster the effective and efficient use of energy storage facilities, beyond the operation of the distribution or transmission system.",
+      "note": "SI 2020/1401 was made to implement this Directive (EM paras 2.1 and 7.1). GB is no longer bound by it, so this is the origin of the rule, not its current legal basis."
+    },
+    {
+      "id": "P4",
+      "kind": "purpose",
+      "applies": "analogous",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft Prohibition on Generating Guidance (23 Feb 2021), para 1.4, p. 5",
+      "quote": "Where competitive activities are carried out by monopoly network operators, there is the potential for competition to be distorted, for new market entrants to be deterred,",
+      "note": "Distribution-licence guidance (conditions 31D/43B), not B6 - but it explains the identical policy from the same Regulations."
+    },
+    {
+      "id": "P5",
+      "kind": "purpose",
+      "applies": "analogous",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft POGG, para 1.5, p. 6",
+      "quote": "Firstly, the licensee operating a generation asset to provide flexibility services may make use of its monopoly position in combination with access to lower cost of capital to compete against market participants, potentially undercutting them on price and thereby distorting competition. Secondly, licensees may have the ability to restrict the activities of market participants by denying (or impeding) their network access and preventing them from offering flexibility services in the first place.",
+      "note": "Two concrete harms: undercutting using regulated cost of capital; restricting rivals' network access (foreclosure)."
+    },
+    {
+      "id": "P6",
+      "kind": "purpose",
+      "applies": "analogous",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft POGG, para 1.6, p. 6",
+      "quote": "Licensees’ incentives to invest efficiently in the network can also be affected, if decisions are driven by shorter-term market signals, rather than longer-term investment signals. There can also be circumstances where the licensee has information about current and future flexibility service needs across its network not available to the wider market, which might give it an undue advantage in competitive activities.",
+      "note": "Biased network investment and privileged information."
+    },
+    {
+      "id": "P7",
+      "kind": "purpose",
+      "applies": "analogous",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft POGG, para 1.7, p. 6",
+      "quote": "In the case of network-owned and operated storage, distortions or foreclosure have the potential to affect not just the uptake of storage by third party providers, but also the uptake of other forms of flexibility",
+      "note": "Foreclosure of rivals, including other flexibility providers."
+    },
+    {
+      "id": "X1",
+      "kind": "counterpoint",
+      "applies": "analogous",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft POGG, para 1.13, p. 8",
+      "quote": "Where generation assets are located close to the licensees’ network operation, there is a greater risk of a conflict of interest existing.",
+      "note": "Counter-argument: a grid booster sits on the licensee's own network, which Ofgem treats as higher conflict risk in the distribution context."
+    },
+    {
+      "id": "X2",
+      "kind": "counterpoint",
+      "applies": "foreign",
+      "source_id": "bnetza-kupferzell-2023",
+      "location": "BNetzA approval of 5 Sep 2023, Gründe I (Netzbooster-Pilotprojekt)",
+      "quote": "kam die Bundesnetzagentur mittels eigener Analysen für den NEP 2021-2035 zu dem Ergebnis, dass von einer Amortisation der Kosten des Netzbooster-Pilotprojekts der Antragstellerin bei konstanter Fortschreibung der Einsparungen erst nach etwa 23 Jahren auszugehen wäre.",
+      "translation": "[unofficial translation] ...the Bundesnetzagentur concluded from its own analyses for the 2021-2035 network development plan that, if the savings are projected forward unchanged, the costs of the applicant's Netzbooster pilot would only pay back after about 23 years.",
+      "note": "Honest caution: the German regulator did not find the pilot economic; it approved it as a pilot of a new operating concept."
+    },
+    {
+      "id": "K1",
+      "kind": "comparator",
+      "applies": "direct",
+      "source_id": "eu-dir-2019-944-art54",
+      "location": "Directive (EU) 2019/944, Article 54(2)",
+      "quote": "By way of derogation from paragraph 1, Member States may allow transmission system operators to own, develop, manage or operate energy storage facilities, where they are fully integrated network components and the regulatory authority has granted its approval, or where all of the following conditions are fulfilled:\n(a) other parties, following an open, transparent and non-discriminatory tendering procedure that is subject to review and approval by the regulatory authority, have not been awarded a right to own, develop, manage or operate such facilities, or could not deliver those services at a reasonable cost and in a timely manner;\n(b) such facilities or non-frequency ancillary services are necessary for the transmission system operators to fulfil their obligations under this Directive for the efficient, reliable and secure operation of the transmission system and they are not used to buy or sell electricity in the electricity markets; and",
+      "note": "The EU rule that B6 1A implements already contains a regulator-approved, tendered derogation for TSO storage that is necessary for secure operation and does not trade. B6 1A does not reproduce that route."
+    },
+    {
+      "id": "K2",
+      "kind": "comparator",
+      "applies": "direct",
+      "source_id": "eu-dir-2019-944-art54",
+      "location": "Directive (EU) 2019/944, Article 54(4)",
+      "quote": "The regulatory authorities shall perform, at regular intervals or at least every five years, a public consultation on the existing energy storage facilities in order to assess the potential availability and interest of other parties in investing in such facilities.",
+      "note": "Periodic market re-test."
+    },
+    {
+      "id": "K3",
+      "kind": "comparator",
+      "applies": "direct",
+      "source_id": "si-2020-1401",
+      "location": "SI 2020/1401, regulation 4(7)(c): new distribution licence condition 43B.3A",
+      "quote": "Where a licensee operates assets under a Category C exception, it must, prior to the expiry of the period of 5 years from the date on which the exception came into force, or such other period as the Authority may direct, prepare a report detailing the willingness of third parties to own, develop, operate or manage such assets in a cost effective manner and provide it to the Authority.",
+      "note": "The same SI inserts a five-year third-party review for distribution licensees that operate storage under a regulator-directed (Category C) exception. B6 1A has no direction route and no review."
+    },
+    {
+      "id": "K4",
+      "kind": "comparator",
+      "applies": "direct",
+      "source_id": "si-2020-1401",
+      "location": "SI 2020/1401, regulation 4(7)(c): new distribution licence condition 43B.3B",
+      "quote": "the licensee must ensure that its activities in this regard are phased out within 18 months of that decision, including by way of a transfer to another undertaking, and as part of the conditions of that procedure the Authority may allow the licensee to receive reasonable compensation, in particular to recover the residual value of its investment in the assets.",
+      "note": "Phase-out mechanism if third parties can deliver."
+    },
+    {
+      "id": "K5",
+      "kind": "comparator",
+      "applies": "analogous",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft POGG, para 3.3, p. 13",
+      "quote": "The licensee seeking a direction has to demonstrate that it has taken reasonable steps to obtain a competitive market-based solution at an efficient cost.",
+      "note": "Ofgem's 'market test first' criterion for distribution directions."
+    },
+    {
+      "id": "K6",
+      "kind": "comparator",
+      "applies": "analogous",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft POGG, para 3.7.5, p. 14",
+      "quote": "compares economic efficiency of bids to traditional solutions (such as network reinforcement) for which the licensee must justify their rationale for developing the base case for a particular site, the choice and use of assets, as well as the value associated with their business case.",
+      "note": "Cost-benefit against reinforcement."
+    },
+    {
+      "id": "K7",
+      "kind": "comparator",
+      "applies": "analogous",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft POGG, para 2.4, p. 9",
+      "quote": "Specifically, this relates to licensees meeting requirements set out in their licence under SLC 31B-31C for IDNOs, and SLC 42-43 for DNOs, which covers aspects such as information flows, independent decision-making, independent directors, restrictions on access to premises, systems, equipment or service between the licensee and the asset operator, and requirements for a compliance officer and the publication of a compliance statement.",
+      "note": "Existing separation measures Ofgem points to for distribution licensees."
+    },
+    {
+      "id": "K8",
+      "kind": "comparator",
+      "applies": "analogous",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft POGG, para 6.2, p. 21",
+      "quote": "To support market transparency, licensees should take all reasonable steps to proactively publish information on all generation assets owned (irrespective of operator), or operated by licensees under the provisions outlined above.",
+      "note": "Transparency register."
+    },
+    {
+      "id": "K9",
+      "kind": "comparator",
+      "applies": "foreign",
+      "source_id": "bnetza-kupferzell-2023",
+      "location": "BNetzA approval of 5 Sep 2023, operative part, no. 1",
+      "quote": "Der Antragstellerin wird nach § 11b Abs. 1 Nr. 1 i.V.m. Abs. 2 EnWG genehmigt, das Batterieenergiespeichersystem der Netzbooster-Pilotanlage Kupferzell M646 (BESS) in ihrem Eigentum zu haben sowie dieses zu errichten, zu verwalten und zu betreiben.",
+      "translation": "[unofficial translation] Under section 11b(1) no. 1 with (2) of the Energy Industry Act (EnWG), the applicant is approved to own the battery energy storage system of the Netzbooster pilot plant Kupferzell M646 (BESS) and to build, manage and operate it.",
+      "note": "Germany: a TSO may own a grid-booster battery with regulator approval."
+    },
+    {
+      "id": "K10",
+      "kind": "comparator",
+      "applies": "foreign",
+      "source_id": "bnetza-kupferzell-2023",
+      "location": "BNetzA approval of 5 Sep 2023, operative part, no. 2",
+      "quote": "Die Genehmigung ergeht unter dem Vorbehalt des Widerrufs für den Fall, dass die Antragstellerin das von ihr ausgeschriebenen Batterieenergiespeichersystem der Netzbooster-Pilotanlage Kupferzell M646 (BESS) entgegen ihrer Selbsterklärung vom 14. Juni 2023 verwendet, um Leistung oder Arbeit auf dem Strommarkt zu kaufen oder zu verkaufen.",
+      "translation": "[unofficial translation] The approval is subject to revocation if the applicant uses the battery system it tendered for the Netzbooster pilot plant Kupferzell M646 (BESS), contrary to its declaration of 14 June 2023, to buy or sell capacity or energy on the electricity market.",
+      "note": "Never-trade condition enforced by a revocation clause."
+    },
+    {
+      "id": "K11",
+      "kind": "comparator",
+      "applies": "foreign",
+      "source_id": "bnetza-kupferzell-2023",
+      "location": "BNetzA approval of 5 Sep 2023, Gründe I (Netzbooster-Konzept)",
+      "quote": "Diese ist auf Antrag des Übertragungsnetzbetreibers unter anderem dann zu erteilen, wenn dieser nachgewiesen hat, dass die Energiespeicheranlage notwendig ist, damit er seinen Verpflichtungen in effizienter Weise nachkommen kann, und der Übertragungsnetzbetreiber ein offenes, transparentes und diskriminierungsfreies Ausschreibungsverfahren durchgeführt hat, bei dem er den Zuschlag zur Errichtung, zur Verwaltung oder zum Betrieb der Energiespeicheranlage nicht an einen Dritten erteilen konnte (sogenannter negativer Markttest).",
+      "translation": "[unofficial translation] On the TSO's application this [approval] is to be granted, among other things, where it has shown that the storage facility is necessary for it to meet its obligations efficiently, and the TSO has run an open, transparent and non-discriminatory tender in which it could not award the contract to build, manage or operate the storage facility to a third party (the so-called 'negative market test').",
+      "note": "German safeguards: necessity + tender ('negative market test')."
+    },
+    {
+      "id": "K12",
+      "kind": "comparator",
+      "applies": "foreign",
+      "source_id": "bnetza-kupferzell-2023",
+      "location": "BNetzA approval of 5 Sep 2023, Gründe I (Netzbooster-Pilotprojekt)",
+      "quote": "Die Anlage dient ausschließlich der Sicherheit und Zuverlässigkeit des Energieversorgungssystems (kurativer Einsatz).",
+      "translation": "[unofficial translation] The facility serves exclusively the security and reliability of the energy supply system (curative use).",
+      "note": "Purpose limitation of the German pilot."
+    },
+    {
+      "id": "K13",
+      "kind": "comparator",
+      "applies": "foreign",
+      "source_id": "bnetza-kupferzell-2023",
+      "location": "BNetzA approval of 5 Sep 2023, Gründe I (Netzbooster-Konzept)",
+      "quote": "Technisch-wirtschaftlicher Grundgedanke eines Netzboosters ist es also, eine reaktive Betriebsweise des Übertragungsnetzes zu ermöglichen, es auf diese Weise höher auslasten zu können und so Engpassmanagementmaßnahmen und die damit verbundenen Kosten zu reduzieren.",
+      "translation": "[unofficial translation] The technical-economic idea of a grid booster is therefore to enable reactive operation of the transmission network, so that it can be utilised more heavily and congestion-management measures and their costs reduced.",
+      "note": "What a grid booster is for: higher utilisation of existing lines and lower congestion-management cost."
+    },
+    {
+      "id": "C1",
+      "kind": "context",
+      "status": "verified_with_correction",
+      "claim": "GB thermal constraint costs in 2025/26 were about £1.96bn (NESO rounds to £2.0bn). The brief's '£1.9bn' is slightly low; use '~£2.0bn' or '£1.96bn'.",
+      "source_id": "neso-abcr-workbook-2026",
+      "location": "NESO Annual Balancing Cost Report 2026 data workbook, sheet 'Thermal outturn'",
+      "quote": "| 2025/26 | 1958197714.17357 | 15385915.345 |",
+      "note": "£1,958,197,714 thermal constraint cost for FY 2025/26. NESO's blog says 'In 2025/26 thermal constraints were £2.0bn' (source neso-balancing-act-3)."
+    },
+    {
+      "id": "C2",
+      "kind": "context",
+      "status": "verified",
+      "claim": "NESO forecasts thermal constraint costs of £3.9bn in 2027 (a short-term forecast that depends on gas prices and outages; NOT all balancing costs).",
+      "source_id": "neso-balancing-act-3",
+      "location": "NESO blog 'The Balancing Act (Part 3: Projections)', 12 Nov 2026",
+      "quote": "Our short-term forecast is for thermal constraint costs of £3.9bn in 2027, reflecting an expectation of continued high gas prices alongside significant network constraints.",
+      "note": "Also in NESO's 2026 Thermal Constraints Update (Nov 2026): 16% of the £3.9bn is driven by outages."
+    },
+    {
+      "id": "C3",
+      "kind": "context",
+      "status": "context_only",
+      "claim": "NESO itself says network reinforcement, not any single tool, is the main lever on constraint costs - grid boosters are a complement, not a cure.",
+      "source_id": "neso-thermal-2026",
+      "location": "NESO 2026 Thermal Constraints Update, Headlines, point 2",
+      "quote": "Delivering network reinforcement remains the single most important lever for reducing future constraint costs",
+      "note": "Keeps the pitch honest: the case is 'remove a needless legal barrier', not 'batteries solve constraints'."
+    },
+    {
+      "id": "C4",
+      "kind": "context",
+      "status": "verified",
+      "claim": "TransnetBW's Kupferzell Netzbooster is a 250 MW / 250 MWh battery approved by the German regulator in Sep 2023.",
+      "source_id": "bnetza-kupferzell-2023",
+      "location": "BNetzA approval of 5 Sep 2023, Gründe I (Netzbooster-Pilotprojekt)",
+      "quote": "Diese soll eine Leistung von 250 MW und eine Kapazität von 250 MWh haben.",
+      "translation": "[unofficial translation] It is to have a capacity of 250 MW and an energy capacity of 250 MWh.",
+      "note": "The brief's 250 MW figure is correct.",
+      "applies": "foreign"
+    },
+    {
+      "id": "C5",
+      "kind": "context",
+      "status": "verified",
+      "claim": "Kupferzell was still under construction on TransnetBW's project page (which includes a news item dated 6 Nov 2026). 'Germany does this' is true of the approval and build, but the facility is not yet shown as operating in the cached sources.",
+      "source_id": "tnbw-kupferzell",
+      "location": "TransnetBW project page 'Netzbooster Kupferzell'",
+      "quote": "Eine davon ist der Netzbooster, der derzeit in Kupferzell gebaut wird.",
+      "translation": "[unofficial translation] One of these is the grid booster currently being built in Kupferzell.",
+      "note": "Do not tell i.AI that the German booster is already saving money; the sources only show it approved and under construction.",
+      "applies": "foreign"
+    },
+    {
+      "id": "C6",
+      "kind": "context",
+      "status": "verified",
+      "claim": "The Ofgem guidance document named in the brief is a DRAFT consultation document about the DISTRIBUTION licence conditions 31D and 43B, not about transmission condition B6.",
+      "source_id": "ofgem-pogg-2021",
+      "location": "Ofgem draft POGG, Overview, p. 1",
+      "quote": "This draft guidance provides detail on Electricity Distribution standard licence conditions 31D, relevant for independent distribution network operators (IDNOs) and standard licence condition 43B, relevant for distribution network operators (DNOs) of the electricity distribution licence.",
+      "note": "It is used here as an analogous statement of purpose (same SI, same policy), clearly labelled as analogous. No transmission-specific Ofgem guidance for B6 1A was found."
+    }
+  ],
+  "notes_on_brief": [
+    "The Ofgem PDF in the brief is draft guidance for distribution conditions 31D/43B, not B6. Its rationale is used as 'analogous' evidence; the direct statements of purpose for transmission are the Explanatory Memorandum (para 7.8) and the Directive's recital 62.",
+    "NESO's 2025/26 thermal constraint cost is £1.96bn (rounded to £2.0bn by NESO), not £1.9bn.",
+    "The £3.9bn for 2027 is NESO's forecast of thermal constraint costs only, and is sensitive to gas prices.",
+    "The Kupferzell booster is approved and under construction, not yet shown as operating.",
+    "The SI as made lacks the words 'or energy management' that Ofgem's licence text contains; the analysis is unaffected."
+  ]
+}

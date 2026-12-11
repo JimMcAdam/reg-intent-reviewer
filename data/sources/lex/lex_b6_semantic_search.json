@@ -1,0 +1,221 @@
+{
+ "lex_request": {
+  "endpoint": "/legislation/section/search",
+  "body": {
+   "query": "licensee must not own, develop, manage or operate an electricity storage facility",
+   "limit": 5
+  },
+  "base_url": "https://lex.lab.i.ai.gov.uk"
+ },
+ "retrieved": "2026-12-10",
+ "response": [
+  {
+   "created_at": "2025-06-11T00:56:45.757224Z",
+   "text": "Section 6) **Standard conditions of electricity interconnector licences**\n\n1) The standard conditions of an electricity interconnector licence are amended as follows. \n2) In condition 19 (operation and development of the interconnector), after paragraph 4, insert— \n5) The licensee must not own, develop, manage or operate an electricity storage facility, except where the licensee owns or operates an electricity storage facility which is situated on the same site as the licensee’s interconnector for the purpose of continuity of supply and system resilience, and the electricity storage facility is not used to buy or sell electricity in the electricity markets. \n6) In this condition: \n\t- “electricity markets” means markets for electricity, including over-the-counter markets and electricity exchanges, markets for the trading of energy, capacity, balancing and ancillary services in all timeframes, including forward, day-ahead and intraday markets;\n\t- “electricity storage” means the conversion of electrical energy into a form of energy that can be stored, the storing of that energy, and the subsequent reconversion of that energy back into electrical energy;\n\t- “electricity storage facility” means a facility where electricity storage occurs; and\n\t- “system resilience” means the ability to avoid, adapt to, and quickly and efficiently recover from potential or actual disturbance in the supply of electricity.\n3) In condition 23 (regional cooperation), for paragraphs 1 to 3 substitute “1. [not in use]”. ",
+   "id": "http://www.legislation.gov.uk/id/uksi/2020/1401/regulation/6",
+   "uri": "http://www.legislation.gov.uk/id/uksi/2020/1401/regulation/6",
+   "legislation_id": "http://www.legislation.gov.uk/id/uksi/2020/1401",
+   "title": "Standard conditions of electricity interconnector licences",
+   "extent": [
+    ""
+   ],
+   "provision_type": "section",
+   "provenance_source": null,
+   "provenance_model": null,
+   "provenance_prompt_version": null,
+   "provenance_timestamp": null,
+   "provenance_response_id": null,
+   "number": 6,
+   "legislation_type": "uksi",
+   "legislation_year": 2020,
+   "legislation_number": 1401
+  },
+  {
+   "created_at": "2025-06-11T00:56:45.700890Z",
+   "text": "Section 3) **Standard conditions of electricity transmission licences**\n\n1) The standard conditions of an electricity transmission licence are amended as follows. \n2) In condition B6 (restriction on activity and financial ring fencing)— \n\ta) after paragraph 1, insert— \n\t1A) 1A The licensee must not own, develop, manage or operate an electricity storage facility, except where the licensee owns or operates an electricity storage facility which is situated on a site on which the licensee carries out its transmission business, for the purpose of continuity of supply and system resilience, and the electricity storage facility is not used to buy or sell electricity in the electricity markets. ; \n\tb) in paragraph 4, at the beginning, for “Nothing” substitute “Subject to paragraph 1A, nothing”; and \n\tc) after paragraph 5, insert— \n\t6) In this condition: \n\t\t- “electricity markets” means markets for electricity, including over-the-counter markets and electricity exchanges, markets for the trading of energy, capacity, balancing and ancillary services in all timeframes, including forward, day-ahead and intraday markets;\n\t\t- “electricity storage” means the conversion of electrical energy into a form of energy that can be stored, the storing of that energy, and the subsequent reconversion of that energy back into electrical energy;\n\t\t- “electricity storage facility” means a facility where electricity storage occurs; and\n\t\t- “system resilience” means the ability to avoid, adapt to, and quickly and efficiently recover from potential or actual disturbance in the supply of electricity.. \n3) In condition B20 (regional cooperation), for paragraphs 1 and 2 substitute “1. [Omitted]”. \n4) In condition E7 (restriction on activity and financial ring fencing)— \n\ta) after paragraph 1, insert— \n\t1A) The licensee must not own, develop, manage or operate an electricity storage facility, except where the licensee owns or operates an electricity storage facility which is situated on a site on which the licensee carries out its transmission business, for the purpose of continuity of supply and system resilience, and the electricity storage facility is not used to buy or sell electricity in the electricity markets. ; \n\tb) in paragraph 4, at the beginning, for “Nothing” substitute “Subject to paragraph 1A, nothing”; and \n\tc) after paragraph 5, insert— \n\t6) In this condition: \n\t\t- “electricity markets” means markets for electricity, including over-the-counter markets and electricity exchanges, markets for the trading of energy, capacity, balancing and ancillary services in all timeframes, including forward, day-ahead and intraday markets;\n\t\t- “electricity storage” means the conversion of electrical energy into a form of energy that can be stored, the storing of that energy, and the subsequent reconversion of that energy back into electrical energy;\n\t\t- “electricity storage facility” means a facility where electricity storage occurs; and\n\t\t- “system resilience” means the ability of the transmission system to avoid, adapt to, and quickly and efficiently recover from potential or actual disturbance in the supply of electricity.\n5) In condition E24 (regional cooperation), for paragraphs 1 and 2 substitute “1. [not in use]”. ",
+   "id": "http://www.legislation.gov.uk/id/uksi/2020/1401/regulation/3",
+   "uri": "http://www.legislation.gov.uk/id/uksi/2020/1401/regulation/3",
+   "legislation_id": "http://www.legislation.gov.uk/id/uksi/2020/1401",
+   "title": "Standard conditions of electricity transmission licences",
+   "extent": [
+    ""
+   ],
+   "provision_type": "section",
+   "provenance_source": null,
+   "provenance_model": null,
+   "provenance_prompt_version": null,
+   "provenance_timestamp": null,
+   "provenance_response_id": null,
+   "number": 3,
+   "legislation_type": "uksi",
+   "legislation_year": 2020,
+   "legislation_number": 1401
+  },
+  {
+   "created_at": "2025-06-11T00:34:36.334820Z",
+   "text": "Article 36) **Ownership of energy storage facilities by distribution system operators**\n\n1) Distribution system operators shall not own, develop, manage or operate energy storage facilities. \n2) By way of derogation from paragraph 1, Member States may allow distribution system operators to own, develop, manage or operate energy storage facilities, where they are fully integrated network components and the regulatory authority has granted its approval, or where all of the following conditions are fulfilled: \n\ta) other parties, following an open, transparent and non-discriminatory tendering procedure that is subject to review and approval by the regulatory authority, have not been awarded a right to own, develop, manage or operate such facilities, or could not deliver those services at a reasonable cost and in a timely manner; \n\tb) such facilities are necessary for the distribution system operators to fulfil their obligations under this Directive for the efficient, reliable and secure operation of the distribution system and the facilities are not used to buy or sell electricity in the electricity markets; and \n\tc) the regulatory authority has assessed the necessity of such a derogation and has carried out an assessment of the tendering procedure, including the conditions of the tendering procedure, and has granted its approval. The regulatory authority may draw up guidelines or procurement clauses to help distribution system operators ensure a fair tendering procedure. \n3) The regulatory authorities shall perform, at regular intervals or at least every five years, a public consultation on the existing energy storage facilities in order to assess the potential availability and interest in investing in such facilities. Where the public consultation, as assessed by the regulatory authority, indicates that third parties are able to own, develop, operate or manage such facilities in a cost-effective manner, the regulatory authority shall ensure that the distribution system operators' activities in this regard are phased out within 18 months. As part of the conditions of that procedure, regulatory authorities may allow the distribution system operators to receive reasonable compensation, in particular to recover the residual value of their investment in the energy storage facilities. \n4) Paragraph 3 shall not apply to fully integrated network components or for the usual depreciation period of new battery storage facilities with a final investment decision until 4 July 2019, provided that such battery storage facilities are: \n\ta) connected to the grid at the latest two years thereafter; \n\tb) integrated into the distribution system; \n\tc) used only for the reactive instantaneous restoration of network security in the case of network contingencies where such restoration measure starts immediately and ends when regular re-dispatch can solve the issue; and \n\td) not used to buy or sell electricity in the electricity markets, including balancing. ",
+   "id": "http://www.legislation.gov.uk/id/eudr/2019/944/article/36",
+   "uri": "http://www.legislation.gov.uk/id/eudr/2019/944/article/36",
+   "legislation_id": "http://www.legislation.gov.uk/id/eudr/2019/944",
+   "title": "Ownership of energy storage facilities by distribution system operators",
+   "extent": [
+    "United Kingdom"
+   ],
+   "provision_type": "section",
+   "provenance_source": null,
+   "provenance_model": null,
+   "provenance_prompt_version": null,
+   "provenance_timestamp": null,
+   "provenance_response_id": null,
+   "number": 36,
+   "legislation_type": "eudr",
+   "legislation_year": 2019,
+   "legislation_number": 944
+  },
+  {
+   "created_at": "2025-06-11T00:34:36.381677Z",
+   "text": "Article 54) **Ownership of energy storage facilities by transmission system operators**\n\n1) Transmission system operators shall not own, develop, manage or operate energy storage facilities. \n2) By way of derogation from paragraph 1, Member States may allow transmission system operators to own, develop, manage or operate energy storage facilities, where they are fully integrated network components and the regulatory authority has granted its approval, or where all of the following conditions are fulfilled: \n\ta) other parties, following an open, transparent and non-discriminatory tendering procedure that is subject to review and approval by the regulatory authority, have not been awarded a right to own, develop, manage or operate such facilities, or could not deliver those services at a reasonable cost and in a timely manner; \n\tb) such facilities or non-frequency ancillary services are necessary for the transmission system operators to fulfil their obligations under this Directive for the efficient, reliable and secure operation of the transmission system and they are not used to buy or sell electricity in the electricity markets; and \n\tc) the regulatory authority has assessed the necessity of such a derogation, has carried out an ex ante review of the applicability of a tendering procedure, including the conditions of the tendering procedure, and has granted its approval. The regulatory authority may draw up guidelines or procurement clauses to help transmission system operators ensure a fair tendering procedure. \n3) The decision to grant a derogation shall be notified to the Commission and ACER together with relevant information about the request and the reasons for granting the derogation. \n4) The regulatory authorities shall perform, at regular intervals or at least every five years, a public consultation on the existing energy storage facilities in order to assess the potential availability and interest of other parties in investing in such facilities. Where the public consultation, as assessed by the regulatory authority, indicates that other parties are able to own, develop, operate or manage such facilities in a cost-effective manner, the regulatory authority shall ensure that transmission system operators' activities in this regard are phased-out within 18 months. As part of the conditions of that procedure, regulatory authorities may allow the transmission system operators to receive reasonable compensation, in particular to recover the residual value of their investment in the energy storage facilities. \n5) Paragraph 4 shall not apply to fully integrated network components or for the usual depreciation period of new battery storage facilities with a final investment decision until 2024, provided that such battery storage facilities are: \n\ta) connected to the grid at the latest two years thereafter; \n\tb) integrated into the transmission system; \n\tc) used only for the reactive instantaneous restoration of network security in the case of network contingencies where such restoration measure starts immediately and ends when regular re-dispatch can solve the issue; and \n\td) not used to buy or sell electricity in the electricity markets, including balancing. ",
+   "id": "http://www.legislation.gov.uk/id/eudr/2019/944/article/54",
+   "uri": "http://www.legislation.gov.uk/id/eudr/2019/944/article/54",
+   "legislation_id": "http://www.legislation.gov.uk/id/eudr/2019/944",
+   "title": "Ownership of energy storage facilities by transmission system operators",
+   "extent": [
+    "United Kingdom"
+   ],
+   "provision_type": "section",
+   "provenance_source": null,
+   "provenance_model": null,
+   "provenance_prompt_version": null,
+   "provenance_timestamp": null,
+   "provenance_response_id": null,
+   "number": 54,
+   "legislation_type": "eudr",
+   "legislation_year": 2019,
+   "legislation_number": 944
+  },
+  {
+   "created_at": "2025-10-17T22:57:50.224089Z",
+   "text": "Section 8R) **Independence of storage facilities**\n\n1) This section applies to a storage facility unless a minor facility exemption is in force in respect of that facility under section 8S. \n2) The owner of a storage facility to which this section applies must, notwithstanding any licence held by the owner, refrain from producing gas in the United Kingdom . \n3) The owner must also, notwithstanding any licence held by the owner, refrain from carrying out any of the following activities in the United Kingdom except to the extent that the activity is necessary for the efficient operation of the storage facility or of another facility used by the owner to store gas— \n\ta) the supply to any premises of gas which has been conveyed to those premises through pipes; \n\tb) the making of an arrangement with a gas transporter for gas to be introduced into, conveyed by means of or taken out of a pipe-line system operated by that gas transporter; \n\tc) any other sale of gas. \n4) If an affiliate of the owner carries out in the United Kingdom an activity which, under subsection (2) or (3), the owner must refrain from carrying out, the owner must operate the storage facility independently of the interests of that affiliate and must, in particular, ensure that— \n\ta) no senior officer or manager of the owner is a senior officer or manager of the affiliate; \n\tb) if a senior officer or manager of the owner has an interest in the affiliate that conflicts, or is likely to conflict, with the interests of the storage facility, the owner maintains procedures to ensure that the storage facility is operated independently of that interest in the affiliate; \n\tc) the owner is entitled to take decisions without the consent of that affiliate in respect of any assets necessary to operate, maintain or develop the storage facility; and \n\td) the owner does not take instructions from the affiliate regarding day to day operations or individual decisions concerning the construction or upgrading of the storage facility. \n5) Subsection (4)(c) and (d) does not prevent a parent undertaking of the owner from requiring the owner— \n\ta) to obtain the parent undertaking’s approval of the owner’s annual financial planning; \n\tb) to comply with restrictions on the owner’s overall indebtedness. \n6) The owner must establish a programme (the “independence programme”) in relation to the owner’s senior officers, other officers, managers and employees for the purpose of ensuring that they do not cause the owner to— \n\ta) discriminate against persons who are not affiliates of the owner; or \n\tb) breach any of the owner’s obligations under section 11C regarding the disclosure or use of information. \n7) The owner must— \n\ta) ensure that compliance with the independence programme is monitored; and \n\tb) each year, publish a report setting out the measures taken in accordance with the independence programme and send a copy to the Authority . \n8) For the purposes of this section a person produces gas if the person— \n\ta) gets natural gas from its natural condition in strata otherwise than as an unintended consequence of the storage of gas, and requires a licence under section 3 of the Petroleum Act 1998 (licences to search and bore for and get petroleum) to do so or would require such a licence if getting the gas in Great Britain; or \n\tb) produces any other gas, including in particular biomethane, which is suitable for conveyance through pipes to premises in accordance with a licence under section 7. \n9) In this section— \n\t- “affiliate”, in relation to a person (“person A”), means— a person who has control of person A; ora person who is under the control of the same person as person A;\n\t- “control” has the meaning given by section 8Q(1);\n\t- “manager”, in relation to the owner of a storage facility or an affiliate of the owner, means a natural person who is responsible, directly or indirectly, for the day to day management of the owner or the affiliate;\n\t- “parent undertaking” has the meaning given by section 1162 of the Companies Act 2006.\n10) The reference in subsection (4)(b) to a conflict of interests includes a conflict of interest and duty and a conflict of duties. ",
+   "id": "http://www.legislation.gov.uk/id/ukpga/1986/44/section/8R",
+   "uri": "http://www.legislation.gov.uk/id/ukpga/1986/44/section/8R",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/1986/44",
+   "title": "Independence of storage facilities",
+   "extent": [
+    "United Kingdom"
+   ],
+   "provision_type": "section",
+   "provenance_source": null,
+   "provenance_model": null,
+   "provenance_prompt_version": null,
+   "provenance_timestamp": null,
+   "provenance_response_id": null,
+   "number": null,
+   "legislation_type": "ukpga",
+   "legislation_year": 1986,
+   "legislation_number": 44
+  },
+  {
+   "created_at": "2025-11-29T16:30:32.428117Z",
+   "text": "37. The Company shall not generate electricity on in or under any lands acquired by them in the city of London.",
+   "id": "http://www.legislation.gov.uk/id/ukla/Vict/56-57/207",
+   "uri": "http://www.legislation.gov.uk/id/ukla/Vict/56-57/207/section/37",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukla/Vict/56-57/207",
+   "title": "Electricity not to be generated on lands in the city of London.",
+   "extent": [],
+   "provision_type": "section",
+   "provenance_source": "llm_ocr",
+   "provenance_model": "gpt-5-mini",
+   "provenance_prompt_version": "1.1_chunked_2",
+   "provenance_timestamp": "2025-11-21T05:42:03.009539",
+   "provenance_response_id": "resp_0b7af292f07db99900691ffaf0d9908190896a1e6d63324198",
+   "number": 207,
+   "legislation_type": "ukla",
+   "legislation_year": 1893,
+   "legislation_number": 207
+  },
+  {
+   "created_at": "2025-11-29T16:30:52.932768Z",
+   "text": "The Company shall not use any land on the north side of the Thames for the purposes of any work for generating or producing electricity.",
+   "id": "http://www.legislation.gov.uk/id/ukla/Vict/56-57/187",
+   "uri": "http://www.legislation.gov.uk/id/ukla/Vict/56-57/187/section/12",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukla/Vict/56-57/187",
+   "title": "Company not to use certain land for generating electricity.",
+   "extent": [],
+   "provision_type": "section",
+   "provenance_source": "llm_ocr",
+   "provenance_model": "gpt-5-mini",
+   "provenance_prompt_version": "1.1_chunked_2",
+   "provenance_timestamp": "2025-11-21T05:49:16.603261",
+   "provenance_response_id": "resp_001d825b4fa7e30400691ffcb3329c81938e122fee900f1698",
+   "number": 187,
+   "legislation_type": "ukla",
+   "legislation_year": 1893,
+   "legislation_number": 187
+  },
+  {
+   "created_at": "2026-07-03T02:17:06.198677Z",
+   "text": "Section 10P) **Long duration electricity storage**\n\n1) The Authority must, as soon as reasonably practicable after this section comes into force, establish and operate a scheme in accordance with this section. \n2) The scheme must be designed for the purpose of encouraging the development and use of long duration electricity storage installations. \n3) The scheme must be open to persons who— \n\ta) hold or intend to apply for a generation licence to operate a long duration electricity storage installation, and \n\tb) meet any other specified criteria. \n4) The scheme must provide for an LDES operator who operates an approved installation— \n\ta) to receive payments from a holder of an electricity system operator licence where the operator’s assessed revenue from that installation is below a specified amount, in specified circumstances, and \n\tb) to make payments to a holder of an electricity system operator licence where the operator’s assessed revenue from that installation is above a specified amount, in specified circumstances. \n5) In subsection (4)— \n\t- “an approved installation” means a long duration electricity storage installation which is approved by the Authority for the purposes of subsection (4) in accordance with the scheme;\n\t- “assessed revenue”, in relation to a long duration electricity storage installation, means the difference between— revenue of a specified kind earned or derived in connection with that installation, andcosts of a specified kind incurred in connection with operating the installation.\n6) The Authority may determine how costs and revenue are to be calculated for the purposes of the scheme. \n7) In setting charges to which Article 18(1) of the Electricity Regulation applies, the holder of an electricity system operator licence may take account of payments it makes or receives under the scheme. \n8) In this section— \n\t- “LDES operator” means a person who, under a generation licence, generates electricity by means of a long duration electricity storage installation;\n\t- “long duration electricity storage installation” means an installation that— generates electricity from stored energy,has an electricity generating capacity of not less than 50 megawatts, andis capable of generating electricity at its full capacity for a continuous period of not less than eight hours;\n\t- “specified” means specified by the Authority for the purposes of the scheme in— a document published by the Authority, ora condition of a licence;\n\t- “stored energy” has the meaning given by section 4(3ZB).\n9) The Secretary of State may by regulations amend the definition of “long duration electricity storage installation” by substituting— \n\ta) for the amount of electricity generating capacity for the time being mentioned in paragraph (b) of the definition, a different amount; \n\tb) for the period for the time being mentioned in paragraph (c) of the definition, a different period (which may not be less than eight hours). ",
+   "id": "http://www.legislation.gov.uk/id/ukpga/1989/29/section/10P",
+   "uri": "http://www.legislation.gov.uk/ukpga/1989/29/section/10P",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/1989/29",
+   "title": "Long duration electricity storage",
+   "extent": [
+    "United Kingdom"
+   ],
+   "provision_type": "section",
+   "provenance_source": null,
+   "provenance_model": null,
+   "provenance_prompt_version": null,
+   "provenance_timestamp": null,
+   "provenance_response_id": null,
+   "number": null,
+   "legislation_type": "ukpga",
+   "legislation_year": 1989,
+   "legislation_number": 29
+  },
+  {
+   "created_at": "2026-02-16T04:22:26.321754Z",
+   "text": "Section 213) **Electricity storage**\nIn section 4 of the Electricity Act 1989 (prohibition on unlicensed generation etc of electricity), after subsection (3) insert— \n3ZA) In subsection (1)(a), the reference to a person who generates electricity includes a reference to a person who generates electricity from stored energy. \n3ZB) In subsection (3ZA), “stored energy” means energy that— \n\ta) was converted from electricity, and \n\tb) is stored for the purpose of its future reconversion into electricity. ",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2023/52/section/213",
+   "uri": "http://www.legislation.gov.uk/id/ukpga/2023/52/section/213",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2023/52",
+   "title": "Electricity storage",
+   "extent": [
+    "United Kingdom"
+   ],
+   "provision_type": "section",
+   "provenance_source": null,
+   "provenance_model": null,
+   "provenance_prompt_version": null,
+   "provenance_timestamp": null,
+   "provenance_response_id": null,
+   "number": 213,
+   "legislation_type": "ukpga",
+   "legislation_year": 2023,
+   "legislation_number": 52
+  },
+  {
+   "created_at": "2026-03-22T06:22:09.710834Z",
+   "text": "Section 26) **Long duration electricity storage**\nIn the Electricity Act 1989, after section 10O insert— *Long duration electricity storage*\n\n\nSection 10P) **Long duration electricity storage**\n\n1) The Authority must, as soon as reasonably practicable after this section comes into force, establish and operate a scheme in accordance with this section. \n2) The scheme must be designed for the purpose of encouraging the development and use of long duration electricity storage installations. \n3) The scheme must be open to persons who— \n\ta) hold or intend to apply for a generation licence to operate a long duration electricity storage installation, and \n\tb) meet any other specified criteria. \n4) The scheme must provide for an LDES operator who operates an approved installation— \n\ta) to receive payments from a holder of an electricity system operator licence where the operator’s assessed revenue from that installation is below a specified amount, in specified circumstances, and \n\tb) to make payments to a holder of an electricity system operator licence where the operator’s assessed revenue from that installation is above a specified amount, in specified circumstances. \n5) In subsection (4) — \n\t- “an approved installation” means a long duration electricity storage installation which is approved by the Authority for the purposes of subsection (4) in accordance with the scheme;\n\t- “assessed revenue”, in relation to a long duration electricity storage installation, means the difference between— revenue of a specified kind earned or derived in connection with that installation, and\n\n\n\n\ncosts of a specified kind incurred in connection with operating the installation.\n6) The Authority may determine how costs and revenue are to be calculated for the purposes of the scheme. \n7) In setting charges to which Article 18(1) of the Electricity Regulation applies, the holder of an electricity system operator licence may take account of payments it makes or receives under the scheme. \n8) In this section— \n\t- “LDES operator” means a person who, under a generation licence, generates electricity by means of a long duration electricity storage installation;\n\t- “long duration electricity storage installation” means an installation that— generates electricity from stored energy,\n\n\n\n\nhas an electricity generating capacity of not less than 50 megawatts, and\n\n\n\n\nis capable of generating electricity at its full capacity for a continuous period of not less than eight hours;\n\t- “specified” means specified by the Authority for the purposes of the scheme in— a document published by the Authority, or\n\n\n\n\na condition of a licence;\n\t- “stored energy” has the meaning given by section 4(3ZB).\n9) The Secretary of State may by regulations amend the definition of “long duration electricity storage installation” by substituting— \n\ta) for the amount of electricity generating capacity for the time being mentioned in paragraph (b) of the definition, a different amount; \n\tb) for the period for the time being mentioned in paragraph (c) of the definition, a different period (which may not be less than eight hours). ",
+   "id": "http://www.legislation.gov.uk/id/ukpga/2025/34/section/26",
+   "uri": "http://www.legislation.gov.uk/ukpga/2025/34/section/26",
+   "legislation_id": "http://www.legislation.gov.uk/id/ukpga/2025/34",
+   "title": "Long duration electricity storage",
+   "extent": [
+    "England",
+    "Wales",
+    "Scotland"
+   ],
+   "provision_type": "section",
+   "provenance_source": null,
+   "provenance_model": null,
+   "provenance_prompt_version": null,
+   "provenance_timestamp": null,
+   "provenance_response_id": null,
+   "number": 26,
+   "legislation_type": "ukpga",
+   "legislation_year": 2025,
+   "legislation_number": 34
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "lex-uksi-2020-1401-sections",
+    "purpose": "Section-level text of SI 2020/1401 (contains the B6 1A insertion) - used to cross-check the legislation.gov.uk XML",
+    "endpoint": "/legislation/section/lookup",
+    "body": {
+      "legislation_id": "uksi/2020/1401",
+      "limit": 20
+    },
+    "file": "lex/lex_uksi-2020-1401_sections.json"
+  },
+  {
+    "id": "lex-b6-semantic-search",
+    "purpose": "Does Lex semantic search find B6 1A from a plain-English description of the rule?",
+    "endpoint": "/legislation/section/search",
+    "body": {
+      "query": "licensee must not own, develop, manage or operate an electricity storage facility",
+      "limit": 5
+    },
+    "file": "lex/lex_b6_semantic_search.json"
+  },
+  {
+    "id": "lex-la2003-en-purpose",
+    "purpose": "Explanatory Notes to the Licensing Act 2003: stated purpose of the licensing system",
+    "endpoint": "/explanatory_note/section/search",
+    "body": {
+      "query": "purpose of the system of licensing licensing objectives",
+      "legislation_id": "ukpga/2003/17",
+      "limit": 3
+    },
+    "file": "lex/lex_la2003_en_purpose.json"
+  },
+  {
+    "id": "lex-la2003-en-sch2",
+    "purpose": "Explanatory Notes to the Licensing Act 2003: Schedule 2 (late night refreshment)",
+    "endpoint": "/explanatory_note/section/search",
+    "body": {
+      "query": "late night refreshment hot food hot drink Schedule 2 exempt supplies",
+      "legislation_id": "ukpga/2003/17",
+      "limit": 4
+    },
+    "file": "lex/lex_la2003_en_schedule2.json"
+  },
+  {
+    "id": "lex-da2015-en-lnr",
+    "purpose": "Explanatory Notes to the Deregulation Act 2015: local exemptions from late night refreshment licensing",
+    "endpoint": "/explanatory_note/section/search",
+    "body": {
+      "query": "late night refreshment exemption designation licensing authority",
+      "legislation_id": "ukpga/2015/20",
+      "limit": 4
+    },
+    "file": "lex/lex_da2015_en_late_night_refreshment.json"
+  },
+  {
+    "id": "lex-psa2016-en",
+    "purpose": "Explanatory Notes to the Psychoactive Substances Act 2016 (all notes)",
+    "endpoint": "/explanatory_note/legislation/lookup",
+    "body": {
+      "legislation_id": "ukpga/2016/2",
+      "limit": 1000
+    },
+    "file": "lex/lex_psa2016_explanatory_notes.json"
+  }
+]

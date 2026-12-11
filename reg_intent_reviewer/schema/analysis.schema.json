@@ -1,0 +1,347 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/reg-intent-reviewer/analysis.schema.json",
+  "title": "Intent-matching analysis of one rule",
+  "description": "Output of an analysis backend. 'evidence' arrays contain ids (P1, K2, C1 ...) of evidence entries in the example file - analyses never quote sources themselves, so they cannot fabricate quotations.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "example_id",
+    "meta",
+    "headline",
+    "purpose",
+    "scope",
+    "amendment",
+    "counterarguments",
+    "open_questions",
+    "limitations"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "example_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "meta": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "backend",
+        "generated_at",
+        "review_status"
+      ],
+      "properties": {
+        "backend": {
+          "type": "string"
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "generated_at": {
+          "type": "string"
+        },
+        "authors": {
+          "type": "string"
+        },
+        "review_status": {
+          "enum": [
+            "precomputed_source_checked_not_legally_reviewed",
+            "UNREVIEWED_AI_OUTPUT",
+            "human_reviewed"
+          ]
+        },
+        "review_note": {
+          "type": "string"
+        }
+      }
+    },
+    "headline": {
+      "type": "string",
+      "minLength": 10
+    },
+    "purpose": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "summary",
+        "objectives"
+      ],
+      "properties": {
+        "summary": {
+          "type": "string",
+          "minLength": 10
+        },
+        "objectives": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "text",
+              "evidence"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^O[0-9]+$"
+              },
+              "text": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Z][0-9]+$"
+                },
+                "minItems": 1
+              }
+            }
+          }
+        }
+      }
+    },
+    "scope": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "wording_covers",
+        "purpose_needs",
+        "cases",
+        "verdict"
+      ],
+      "properties": {
+        "wording_covers": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "purpose_needs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string"
+          }
+        },
+        "cases": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "scenario",
+              "captured_by_wording",
+              "needed_for_purpose",
+              "classification",
+              "reasoning",
+              "evidence"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^S[0-9]+$"
+              },
+              "scenario": {
+                "type": "string"
+              },
+              "captured_by_wording": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unclear"
+                ]
+              },
+              "needed_for_purpose": {
+                "enum": [
+                  "yes",
+                  "no",
+                  "unclear"
+                ]
+              },
+              "classification": {
+                "enum": [
+                  "correctly_captured",
+                  "correctly_excluded",
+                  "over_captured",
+                  "under_captured",
+                  "ambiguous"
+                ]
+              },
+              "reasoning": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Z][0-9]+$"
+                }
+              }
+            }
+          }
+        },
+        "verdict": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "mismatch",
+            "confidence",
+            "summary"
+          ],
+          "properties": {
+            "mismatch": {
+              "enum": [
+                "none",
+                "minor",
+                "material"
+              ]
+            },
+            "confidence": {
+              "enum": [
+                "low",
+                "medium",
+                "high"
+              ]
+            },
+            "summary": {
+              "type": "string",
+              "minLength": 10
+            }
+          }
+        }
+      }
+    },
+    "amendment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "recommendation",
+        "approach",
+        "draft_text",
+        "why_minimal",
+        "safeguards",
+        "alternatives"
+      ],
+      "properties": {
+        "recommendation": {
+          "enum": [
+            "amend",
+            "evidence_needed",
+            "no_change"
+          ]
+        },
+        "approach": {
+          "type": "string"
+        },
+        "draft_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "description": "Illustrative drafting for discussion, not parliamentary-counsel drafting. null when no_change."
+        },
+        "why_minimal": {
+          "type": "string"
+        },
+        "safeguards": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "risk",
+              "safeguard",
+              "evidence"
+            ],
+            "properties": {
+              "risk": {
+                "type": "string"
+              },
+              "safeguard": {
+                "type": "string"
+              },
+              "evidence": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[A-Z][0-9]+$"
+                }
+              }
+            }
+          }
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "option",
+              "assessment"
+            ],
+            "properties": {
+              "option": {
+                "type": "string"
+              },
+              "assessment": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    },
+    "counterarguments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "point",
+          "response",
+          "evidence"
+        ],
+        "properties": {
+          "point": {
+            "type": "string"
+          },
+          "response": {
+            "type": "string"
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[A-Z][0-9]+$"
+            }
+          }
+        }
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limitations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

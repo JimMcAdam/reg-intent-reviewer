@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.0",
+  "example_id": "psychoactive-substances",
+  "meta": {
+    "backend": "precomputed",
+    "model": null,
+    "generated_at": "2026-12-10",
+    "authors": "Drafted by Cody (AI coding assistant) from the cached sources on 10 Dec 2026. Every quotation the report prints is machine-verified against the cached sources; the reasoning is NOT yet reviewed by a lawyer, Ofgem, NESO or Jim.",
+    "review_status": "precomputed_source_checked_not_legally_reviewed",
+    "review_note": "Not legal advice. Jim should read and challenge the reasoning before showing it to anyone."
+  },
+  "headline": "No material mismatch: the definition is deliberately wide because the policy problem was a moving target of new substances, and the over-capture risk (food, alcohol, tobacco, caffeine, medicines) is handled by an explicit exemption list plus a power to amend it.",
+  "purpose": {
+    "summary": "A blanket ban on new psychoactive substances ('legal highs') that cannot be controlled one substance at a time because new ones appear faster than they can be listed, with a public-health and anti-social-behaviour rationale.",
+    "objectives": [
+      {
+        "id": "O1",
+        "text": "Close the gap left by substance-by-substance control of new psychoactive substances by banning the whole class by effect.",
+        "evidence": [
+          "P1",
+          "P2"
+        ]
+      },
+      {
+        "id": "O2",
+        "text": "Protect public health from substances not yet assessed for harm.",
+        "evidence": [
+          "P3",
+          "P4"
+        ]
+      },
+      {
+        "id": "O3",
+        "text": "Reach long-standing intoxicants as well as novel chemicals where they are used as 'legal highs'.",
+        "evidence": [
+          "P5"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "wording_covers": [
+      "Any substance capable of producing a psychoactive effect (stimulating or depressing the central nervous system so as to affect mental functioning or emotional state) that is not an exempted substance.",
+      "Exempted substances: controlled drugs, medicinal products, alcohol, nicotine and tobacco products, caffeine, and food (unless it contains a prohibited ingredient).",
+      "The Secretary of State can add to, or vary, the exemptions by regulations."
+    ],
+    "purpose_needs": [
+      "A definition that is not tied to a list of named chemicals, so it keeps up with new substances.",
+      "A way to keep everyday substances out of scope."
+    ],
+    "cases": [
+      {
+        "id": "S1",
+        "scenario": "A newly synthesised chemical designed to mimic cannabis, sold labelled 'not for human consumption', not yet on any drug schedule.",
+        "captured_by_wording": "yes",
+        "needed_for_purpose": "yes",
+        "classification": "correctly_captured",
+        "reasoning": "Exactly the problem the Act addresses (P1, P2).",
+        "evidence": [
+          "P1",
+          "P2"
+        ]
+      },
+      {
+        "id": "S2",
+        "scenario": "Coffee, tea or an energy drink containing caffeine.",
+        "captured_by_wording": "no",
+        "needed_for_purpose": "no",
+        "classification": "correctly_excluded",
+        "reasoning": "Caffeine is listed in Schedule 1.",
+        "evidence": [
+          "K1"
+        ]
+      },
+      {
+        "id": "S3",
+        "scenario": "Beer, wine and spirits; cigarettes and e-cigarettes.",
+        "captured_by_wording": "no",
+        "needed_for_purpose": "no",
+        "classification": "correctly_excluded",
+        "reasoning": "Alcohol, nicotine and tobacco products are listed in Schedule 1.",
+        "evidence": [
+          "K1"
+        ]
+      },
+      {
+        "id": "S4",
+        "scenario": "Nutmeg or cocoa used in cooking, which can have psychoactive effects.",
+        "captured_by_wording": "no",
+        "needed_for_purpose": "no",
+        "classification": "correctly_excluded",
+        "reasoning": "The Explanatory Notes explain that the food exemption is drafted so that such naturally occurring substances fall outside the ban.",
+        "evidence": [
+          "K2"
+        ]
+      },
+      {
+        "id": "S5",
+        "scenario": "A long-standing recreational intoxicant such as nitrous oxide.",
+        "captured_by_wording": "yes",
+        "needed_for_purpose": "yes",
+        "classification": "correctly_captured",
+        "reasoning": "The Explanatory Notes name nitrous oxide among the intoxicants within the 'legal highs' mischief, so the wide wording is intended here.",
+        "evidence": [
+          "P5"
+        ]
+      },
+      {
+        "id": "S6",
+        "scenario": "A prescribed or over-the-counter medicine with a sedative effect.",
+        "captured_by_wording": "no",
+        "needed_for_purpose": "no",
+        "classification": "correctly_excluded",
+        "reasoning": "'Medicinal products' are listed in Schedule 1.",
+        "evidence": [
+          "K1"
+        ]
+      }
+    ],
+    "verdict": {
+      "mismatch": "none",
+      "confidence": "medium",
+      "summary": "Wording and purpose line up: the width of the definition is the point, and over-capture is handled explicitly. Confidence is medium because only the statute and its Explanatory Notes were examined: nothing on enforcement, case law or evaluation, which is where practical over- or under-reach would show up."
+    }
+  },
+  "amendment": {
+    "recommendation": "no_change",
+    "approach": "No amendment proposed. A useful review step would be to check, periodically, whether requests to extend Schedule 1 are being made and dealt with under the existing section 3(2) power.",
+    "draft_text": null,
+    "why_minimal": "There is no mismatch to correct on the sources examined.",
+    "safeguards": [],
+    "alternatives": [
+      {
+        "option": "Replace the effect-based definition with a list of named substances.",
+        "assessment": "Would narrow the rule but reintroduce exactly the problem the Act was written to solve (P2)."
+      }
+    ]
+  },
+  "counterarguments": [
+    {
+      "point": "'Capable of producing a psychoactive effect' is so wide that it could catch ordinary products not thought of in 2016.",
+      "response": "That is the design trade-off; the exemption list and the regulation-making power exist to deal with it. Whether they have been used well in practice is outside the sources examined.",
+      "evidence": [
+        "K1",
+        "K2"
+      ]
+    }
+  ],
+  "open_questions": [
+    "Has the exemption list needed changes since 2016, and have any prosecutions or seizures involved substances outside the original mischief?"
+  ],
+  "limitations": [
+    "Only the Act and the Explanatory Notes (via Lex) were consulted: no case law, Home Office reviews, enforcement data or later amendments or related legislation.",
+    "A 'no mismatch' result means 'none found in these sources', not 'proven none'.",
+    "Reasoning drafted by an AI assistant; not legal advice and not reviewed by a human expert."
+  ]
+}

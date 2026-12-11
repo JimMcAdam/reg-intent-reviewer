@@ -1,0 +1,67 @@
+{
+  "id": "late-night-refreshment",
+  "title": "Licensing of late-night hot food and drink (Licensing Act 2003, Schedule 2, para 1)",
+  "domain": "Licensing / local regulation (England and Wales)",
+  "tagline": "A broad trigger that Parliament has already had to soften locally - does the national default still match its purpose?",
+  "rule": {
+    "citation": "Licensing Act 2003 (c. 17), Schedule 2, paragraph 1(1), current revised text retrieved from legislation.gov.uk on 10 Dec 2026 (includes amendments made by the Deregulation Act 2015).",
+    "url": "https://www.legislation.gov.uk/ukpga/2003/17/schedule/2",
+    "source_id": "la2003-sch2",
+    "text": "For the purposes of this Act, a person “provides late night refreshment” if—\n(a) at any time between the hours of 11.00 p.m. and 5.00 a.m., he supplies hot food or hot drink to members of the public, or a section of the public, on or from any premises, whether for consumption on or off the premises, or\n(b) at any time between those hours when members of the public, or a section of the public, are admitted to any premises, he supplies, or holds himself out as willing to supply, hot food or hot drink to any persons, or to persons of a particular description, on or from those premises, whether for consumption on or off the premises,\nunless the supply is an exempt supply by virtue of paragraph 2A, 3, 4 or 5.",
+    "definitions": "The following supplies of hot food or hot drink are exempt supplies for the purposes of paragraph 1(1)—\n(a) the supply of hot drink which consists of or contains alcohol,\n(b) the supply of hot drink by means of a vending machine,\n(c) the supply of hot food or hot drink free of charge,\n(d) the supply of hot food or hot drink by a registered charity or a person authorised by a registered charity,\n(e) the supply of hot food or hot drink on a vehicle at a time when the vehicle is not permanently or temporarily parked.",
+    "definitions_citation": "Schedule 2, paragraph 5(1) (miscellaneous exempt supplies).",
+    "variants": []
+  },
+  "cross_checks": [],
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "purpose",
+      "applies": "direct",
+      "source_id": "la2003-s4",
+      "location": "Licensing Act 2003, section 4(2) (the Act's own statement of the licensing objectives)",
+      "quote": "The licensing objectives are—\n(a) the prevention of crime and disorder;\n(b) public safety;\n(c) the prevention of public nuisance; and\n(d) the protection of children from harm.",
+      "note": "Statute text, not commentary: licensing authorities must carry out their functions with a view to promoting these (s.4(1))."
+    },
+    {
+      "id": "P2",
+      "kind": "purpose",
+      "applies": "direct",
+      "source_id": "lex-la2003-en-purpose",
+      "location": "Explanatory Notes to the Licensing Act 2003, para 7 (via Lex)",
+      "quote": "The purpose of the system of licensing for licensable activities is to promote four fundamental objectives (“the licensing objectives”).",
+      "note": "Late-night refreshment is one of the four 'licensable activities' (s.1(1))."
+    },
+    {
+      "id": "C1",
+      "kind": "context",
+      "status": "context_only",
+      "claim": "The Explanatory Notes describe what late-night refreshment is but, in the notes retrieved, give no separate rationale for including hot drinks.",
+      "source_id": "lex-la2003-en-sch2",
+      "location": "Explanatory Notes to the Licensing Act 2003, para 303 (via Lex)",
+      "quote": "For the purposes of the Act, late night refreshment means the supply of hot food or hot drink to the public, for consumption on or off the premises, between 11pm and 5am.",
+      "note": "Absence of a stated rationale in the retrieved notes is itself a finding: the purpose of this limb has to be inferred from the Act's general objectives."
+    },
+    {
+      "id": "K1",
+      "kind": "comparator",
+      "applies": "direct",
+      "source_id": "lex-da2015-en-lnr",
+      "location": "Explanatory Notes to the Deregulation Act 2015, para 338 (via Lex)",
+      "quote": "This section inserts new paragraph 2A into Schedule 2 to the 2003 Act to confer powers on a licensing authority to exempt a supply of hot food or hot drink from the requirements in Schedule 2 in three respects.",
+      "note": "Parliament later gave local licensing authorities power to exempt areas, premises descriptions and time periods."
+    },
+    {
+      "id": "K2",
+      "kind": "comparator",
+      "applies": "direct",
+      "source_id": "la2003-sch2",
+      "location": "Licensing Act 2003, Schedule 2, paragraph 2A(1)",
+      "quote": "The supply of hot food or hot drink is an exempt supply for the purposes of paragraph 1(1) if it takes place—\n(a) on or from premises which are wholly situated in an area designated by the relevant licensing authority;\n(b) on or from premises which are of a description designated by the relevant licensing authority; or\n(c) during a period (beginning no earlier than 11.00 p.m. and ending no later than 5.00 a.m.) designated by the relevant licensing authority.",
+      "note": "The national default remains 'licensable'; exemption is opt-in, authority by authority."
+    }
+  ],
+  "notes_on_brief": [
+    "This example was chosen by the prototype's author, not the brief. The Explanatory Notes retrieved give no rationale for covering hot drinks specifically, so the mismatch analysis rests on inference and is marked low confidence."
+  ]
+}

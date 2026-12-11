@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0",
+  "example_id": "storage-b6",
+  "meta": {
+    "backend": "precomputed",
+    "model": null,
+    "generated_at": "2026-12-10",
+    "authors": "Drafted by Cody (AI coding assistant) from the cached sources on 10 Dec 2026. Every quotation the report prints is machine-verified against the cached sources; the reasoning is NOT yet reviewed by a lawyer, Ofgem, NESO or Jim.",
+    "review_status": "precomputed_source_checked_not_legally_reviewed",
+    "review_note": "Not legal advice. Jim should read and challenge the reasoning before showing it to anyone."
+  },
+  "headline": "Paragraph 1A is well matched to storage that trades in markets, but it also bans a non-trading, system-operator-dispatched 'grid booster' battery that cannot distort the markets the ban exists to protect. The exception is too narrow, and there is no approval route for the safe cases.",
+  "purpose": {
+    "summary": "The stated purpose (Explanatory Memorandum 7.8; the EU Directive the SI implements; Ofgem's draft guidance for the sister distribution conditions) is to keep energy-storage services market-based and competitive by stopping regulated monopoly network owners from distorting competition, foreclosing rivals, using privileged information, biasing network investment or cross-subsidising storage from regulated activities.",
+    "objectives": [
+      {
+        "id": "O1",
+        "text": "Keep energy-storage services market-based and competitive.",
+        "evidence": [
+          "P1",
+          "P2",
+          "P3"
+        ]
+      },
+      {
+        "id": "O2",
+        "text": "Stop a monopoly network owner distorting competition: undercutting rivals using its regulated cost of capital, or restricting rivals' access and so foreclosing them.",
+        "evidence": [
+          "P3",
+          "P4",
+          "P5",
+          "P7"
+        ]
+      },
+      {
+        "id": "O3",
+        "text": "Stop the network owner exploiting privileged information, and stop storage ownership biasing network investment decisions.",
+        "evidence": [
+          "P6"
+        ]
+      },
+      {
+        "id": "O4",
+        "text": "Avoid cross-subsidy between storage and the regulated network functions.",
+        "evidence": [
+          "P3"
+        ]
+      }
+    ]
+  },
+  "scope": {
+    "wording_covers": [
+      "Any 'electricity storage facility': any facility where electricity is converted to a storable form and back again (definition in paragraph 6), of any technology and any size.",
+      "Four activities, not one: 'own, develop, manage or operate'. Merely developing a facility is caught.",
+      "The ban applies whether or not the facility ever trades, who dispatches it, and how its costs are recovered.",
+      "One exception only: a facility on a site where the licensee carries out its transmission business, for the purpose of continuity of supply and system resilience, that is not used to buy or sell electricity in the electricity markets. The wording offers no regulator-approval or tender route for anything else (unlike the distribution conditions in the same SI)."
+    ],
+    "purpose_needs": [
+      "Keep transmission owners out of storage that competes in, or could distort, the markets for energy, capacity, balancing and ancillary services.",
+      "Prevent the transmission owner using its control of the network, or its information about it, to favour its own storage.",
+      "Prevent foreclosure of third parties who could provide the same service, including network-constraint services.",
+      "The purpose does not, on the face of the sources, require blocking an asset that never trades, is dispatched only by the independent system operator for network security, is paid for through regulated cost recovery, and is built only after third parties have had a fair chance to offer the service."
+    ],
+    "cases": [
+      {
+        "id": "S1",
+        "scenario": "A transmission-owner battery that trades energy or sells balancing, ancillary or capacity services in the electricity markets.",
+        "captured_by_wording": "yes",
+        "needed_for_purpose": "yes",
+        "classification": "correctly_captured",
+        "reasoning": "This is the core target: a monopoly owner competing with merchant storage using regulated finance and network knowledge (O1-O3).",
+        "evidence": [
+          "P3",
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "S2",
+        "scenario": "A small on-site battery at an existing transmission site that keeps the site running during a disturbance and never trades.",
+        "captured_by_wording": "no",
+        "needed_for_purpose": "no",
+        "classification": "correctly_excluded",
+        "reasoning": "Falls inside the express exception (on a transmission-business site, for continuity of supply and system resilience, not trading). No competition concern arises.",
+        "evidence": [
+          "P2"
+        ]
+      },
+      {
+        "id": "S3",
+        "scenario": "A 'grid booster' battery at a constraint boundary on a site that is not one where the licensee carries out its transmission business. It never trades; the system operator alone dispatches it, after a fault, so that existing lines can carry more power in normal operation.",
+        "captured_by_wording": "yes",
+        "needed_for_purpose": "no",
+        "classification": "over_captured",
+        "reasoning": "Nothing in the facility's operation touches the electricity markets, so the undercutting and trading-based distortion channels in P3 and P5 are absent, and independent dispatch removes most of the privileged-information channel. Two risks remain and are real: foreclosing third parties who could offer the same constraint service (P7), and biasing investment towards owned assets (P6). Those are risks of how the asset is procured and paid for, which a tender and a review can address (K1, K3). A blanket ban is wider than the purpose needs. Germany's regulator allowed exactly this kind of asset with approval conditions (K9-K12).",
+        "evidence": [
+          "P3",
+          "P5",
+          "P6",
+          "P7",
+          "K1",
+          "K9",
+          "K10",
+          "K11",
+          "K12",
+          "K13"
+        ]
+      },
+      {
+        "id": "S4",
+        "scenario": "The same non-trading, system-operator-dispatched booster, but located on an existing transmission-business site such as a substation.",
+        "captured_by_wording": "unclear",
+        "needed_for_purpose": "no",
+        "classification": "ambiguous",
+        "reasoning": "The site limb may be met, but the exception also requires the purpose to be 'continuity of supply and system resilience'. 'System resilience' is defined as the ability to avoid, adapt to and recover from disturbance. A post-fault booster arguably qualifies; using storage to raise normal transfer limits and cut congestion costs arguably does not. The wording does not settle this and there is no approval route to resolve it, which is itself a drafting weakness. Ofgem's view is not established in the sources used.",
+        "evidence": [
+          "P2",
+          "K13"
+        ]
+      },
+      {
+        "id": "S5",
+        "scenario": "A third party (not a transmission licensee) owns and operates a battery and sells a network-security service to the system operator.",
+        "captured_by_wording": "no",
+        "needed_for_purpose": "no",
+        "classification": "correctly_excluded",
+        "reasoning": "The prohibition binds only the licensee, so this market route remains open and is the outcome the policy prefers. Whether it works for boosters in practice (revenue stack, locational siting, contract length) is not analysed here.",
+        "evidence": [
+          "P1",
+          "K5"
+        ]
+      },
+      {
+        "id": "S6",
+        "scenario": "A transmission-owner battery that does not trade but is dispatched at the owner's own discretion, for example to suit its own commercial position.",
+        "captured_by_wording": "yes",
+        "needed_for_purpose": "yes",
+        "classification": "correctly_captured",
+        "reasoning": "Owner-controlled dispatch recreates the information and conflict-of-interest risks. This is why the proposed amendment requires dispatch only by the independent system operator on published criteria.",
+        "evidence": [
+          "P5",
+          "P6"
+        ]
+      },
+      {
+        "id": "S7",
+        "scenario": "A cost-regulated transmission-owner battery that also sells spare capacity into a market.",
+        "captured_by_wording": "yes",
+        "needed_for_purpose": "yes",
+        "classification": "correctly_captured",
+        "reasoning": "Any market participation brings back the competition concern; the amendment keeps the never-trade condition and Germany backs it with a revocation clause (K10).",
+        "evidence": [
+          "P3",
+          "K10"
+        ]
+      }
+    ],
+    "verdict": {
+      "mismatch": "material",
+      "confidence": "medium",
+      "summary": "The prohibition fits its purpose for trading storage but is wider than the purpose for non-trading, independently dispatched network-security storage (S3), and ambiguous for the same asset on an existing site (S4). Confidence is medium, not high, because: (a) no GB-specific cost-benefit case for boosters is in the sources, and Germany's regulator found no economic payback for its pilot for about 23 years (X2); (b) how Ofgem reads 'site' and 'system resilience' for boosters is untested here; (c) foreclosure of third-party constraint solutions is a genuine risk that the amendment must manage rather than ignore."
+    }
+  },
+  "amendment": {
+    "recommendation": "amend",
+    "approach": "Keep the ban as the default. Add one new paragraph (1B) that lets the Authority, case by case, permit a transmission-owner storage facility that (i) is necessary for secure operation of the transmission system, (ii) is only built after an approved open tender fails to deliver the service from a third party, (iii) never trades, (iv) is dispatched only by the system operator on published criteria, and (v) is paid for only through regulator-approved allowances. Add a short second paragraph (1C) copying the five-year third-party review and 18-month phase-out that the same SI already gives distribution licensees.",
+    "draft_text": "1B. Paragraph 1A does not prevent the licensee from owning, developing, managing or operating an electricity storage facility where the Authority has directed that each of the following is met in respect of that facility:\n(a) the facility is necessary for the efficient, reliable and secure operation of the licensee's transmission system, including the management of constraints on that system;\n(b) following an open, transparent and non-discriminatory tendering procedure approved in advance by the Authority, no other person has been awarded the right to own, develop, manage or operate the facility, or could provide equivalent services at a reasonable cost and in a timely manner;\n(c) the facility is not used, whether directly or through any other person, to buy or sell electricity in the electricity markets;\n(d) the facility is dispatched only by the person responsible for the operation of the national electricity transmission system, in accordance with published criteria, for the purpose of maintaining the security of that system; and\n(e) the costs of the facility are recovered only through allowances approved by the Authority, and any revenue received in respect of it is credited against those allowances.\n1C. Where the licensee operates a facility under paragraph 1B it must, before the end of 5 years from the date of the direction, or such other period as the Authority may direct, prepare a report on the willingness of third parties to own, develop, operate or manage such a facility in a cost effective manner and provide it to the Authority. If, following consultation, the Authority decides that the conditions in paragraph 1B(b) are no longer met, the licensee must phase out its activities in respect of the facility within 18 months, and the Authority may allow it to receive reasonable compensation, in particular to recover the residual value of its investment.",
+    "why_minimal": "It changes no existing words of 1A, leaves trading storage prohibited, creates no new right without regulator approval, and reuses conditions that already exist in Article 54 of the Directive and in condition 43B of the distribution licence made by the same SI (K1-K4). It is the smallest change that distinguishes 'could distort a market' from 'cannot'. DRAFT for discussion: illustrative wording, not parliamentary-counsel drafting.",
+    "safeguards": [
+      {
+        "risk": "Storage creeps into trading.",
+        "safeguard": "Never-trade condition (1B(c)) including trading through another person; approval revocable if used to trade, as the German approval is (K10); audit and publish dispatch data.",
+        "evidence": [
+          "K1",
+          "K10"
+        ]
+      },
+      {
+        "risk": "The network owner uses discretion over dispatch or privileged information for advantage.",
+        "safeguard": "Dispatch only by the independent system operator on published criteria (1B(d)); apply the existing separation measures (information flows, independent decision-making, compliance officer) that Ofgem already points to for distribution licensees.",
+        "evidence": [
+          "P6",
+          "K7"
+        ]
+      },
+      {
+        "risk": "Foreclosing third-party providers of the same service.",
+        "safeguard": "Approved open tender first (1B(b)), technology-neutral and compared with reinforcement; five-yearly third-party review with 18-month phase-out (1C). Germany's 'negative market test' is the same idea.",
+        "evidence": [
+          "P5",
+          "P7",
+          "K2",
+          "K3",
+          "K4",
+          "K5",
+          "K6",
+          "K11"
+        ]
+      },
+      {
+        "risk": "Gold-plating or poor value, especially as Germany's own analysis found a long payback.",
+        "safeguard": "Cost recovery only through Authority-approved allowances after a business case against reinforcement and alternatives (1B(e)); start with pilots and evaluate them.",
+        "evidence": [
+          "X2",
+          "K6"
+        ]
+      },
+      {
+        "risk": "Opacity.",
+        "safeguard": "Public register of any transmission-owner-operated storage, as Ofgem proposes for distribution directions.",
+        "evidence": [
+          "K8"
+        ]
+      }
+    ],
+    "alternatives": [
+      {
+        "option": "Do nothing and rely on third-party storage selling constraint services.",
+        "assessment": "Consistent with the policy preference for market solutions and needs no legislation, but leaves no route to a booster even where a tender fails or no third party can supply it. Whether third parties can serve boosters cost-effectively is not shown by these sources."
+      },
+      {
+        "option": "Widen the existing exception to 'any storage that does not trade'.",
+        "assessment": "Simpler, but drops the tender, independent-dispatch and cost-regulation safeguards that deal with foreclosure and investment bias. Not recommended."
+      },
+      {
+        "option": "Use a case-by-case derogation from the licence condition.",
+        "assessment": "Ofgem's draft guidance mentions a derogation process in the distribution context. Whether one is usable for B6 1A is not established here; if it is, it may deliver the same result without a licence change. Needs checking with Ofgem."
+      }
+    ]
+  },
+  "counterarguments": [
+    {
+      "point": "A booster sits on the transmission owner's own network. Ofgem's guidance treats close proximity to the licensee's network as a higher conflict-of-interest risk.",
+      "response": "True for assets that compete in markets. The amendment removes the trading channel and the dispatch discretion; the remaining proximity risk (investment bias, foreclosure) is what the tender, cost regulation and five-year review are for.",
+      "evidence": [
+        "X1",
+        "P6"
+      ]
+    },
+    {
+      "point": "Transmission owners earn a return on capital, so may prefer building batteries to buying services or reinforcing the network.",
+      "response": "This is the investment-bias risk. It is why approval depends on a failed tender and a business case against reinforcement, and why the licensee must exit if third parties can deliver.",
+      "evidence": [
+        "P6",
+        "K6"
+      ]
+    },
+    {
+      "point": "There is no evidence in these sources that GB boosters would pay for themselves; Germany's regulator found a roughly 23-year payback and approved only a pilot.",
+      "response": "Agreed. The amendment is permissive and approval-based, not a mandate. The pitch is to remove a barrier so that a case can be tested, not to claim that boosters are proven.",
+      "evidence": [
+        "X2",
+        "C3"
+      ]
+    },
+    {
+      "point": "The rule implements an EU Directive that no longer binds GB, so the 'purpose' is inherited.",
+      "response": "The Explanatory Memorandum states the purpose in the UK government's own words (P1), so it remains the stated purpose. Being free of the Directive also means GB can adopt the Directive's own derogation route if it chooses.",
+      "evidence": [
+        "P1",
+        "P3",
+        "K1"
+      ]
+    }
+  ],
+  "open_questions": [
+    "How does Ofgem read 'site on which the licensee carries out its transmission business' and 'system resilience' for a grid booster on an existing substation (case S4)?",
+    "Is there an existing derogation route for B6 1A, and has anyone tried it for a network-security battery?",
+    "The SI as made and Ofgem's licence text differ by the words 'or energy management'. Which is operative, and how and when did the licence text change? (Check Ofgem's Electronic Public Register.)",
+    "What GB-specific cost-benefit evidence exists for boosters, and how much of the NESO thermal-constraint cost (about £2bn in 2025/26; £3.9bn forecast for 2027) could they plausibly address? NESO names network reinforcement as the main lever (C3).",
+    "Can third-party batteries already be contracted for post-fault constraint services at competitive cost?"
+  ],
+  "limitations": [
+    "Based only on the cached texts listed in the sources section; no GB engineering, cost or market data was analysed.",
+    "Ofgem's guidance used for the competition harms is draft guidance for DISTRIBUTION licences (analogous evidence); the direct transmission-specific purpose statements are the Explanatory Memorandum and the EU recital.",
+    "The German evidence is one pilot that is approved and under construction; it is not evidence of GB savings.",
+    "Germany is an imperfect precedent: TransnetBW is a transmission system operator that runs its own grid, whereas in GB transmission ownership (the TOs) and system operation (NESO) are separate bodies. How NESO would dispatch a TO-owned asset, and who bears which risk, needs design work that this prototype does not attempt.",
+    "The proposed paragraph is illustrative drafting; it has not been tested against the rest of the licence or by a lawyer.",
+    "Reasoning drafted by an AI assistant and not yet reviewed by a human expert. Not legal advice."
+  ]
+}
